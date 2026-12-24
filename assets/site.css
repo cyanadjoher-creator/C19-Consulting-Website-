@@ -81,7 +81,7 @@ a.tile:hover .cap>span:first-child{text-decoration:underline;text-underline-offs
 .svc .more{display:inline-block;margin-top:8px}
 .sol .approach-intro{margin-top:36px;padding:0}
 .sol .approach li{padding-left:0;padding-right:0}
-#brand-management + #contact{margin-top:64px}
+.scope + #contact{margin-top:64px}
 .approach-intro{margin:72px 0 20px;padding:0 var(--pad);max-width:520px}
 .approach{list-style:none;border-bottom:1px solid var(--line)}
 .approach li{display:grid;grid-template-columns:104px minmax(0,508fr) minmax(0,588fr);border-top:1px solid var(--line);padding:11px var(--pad) 12px;color:var(--grey)}

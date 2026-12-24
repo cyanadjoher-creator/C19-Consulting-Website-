@@ -186,7 +186,7 @@
         <h2 class="label">01 · On request</h2>
         <div class="decks">${(C.decks || []).map((d, i) => `
           <section class="deck"><div class="im">${d.image ? img(d.image, d.title) : esc(d.placeholder)}</div><h3>${esc(d.title)}</h3><p>${esc(d.desc)}</p><a class="under" href="#contact" data-deck="${i}">&gt; ${esc(d.cta)}</a></section>`).join('')}</div>
-        ${C.management ? `<section id="brand-management"><h2 class="label">02 · ${esc(C.management.title)}</h2><p class="approach-intro">${esc(C.management.intro)}</p>${steps(C.management.steps)}</section>` : ''}
+        ${[['brand-management', C.management], ['cultural-intelligence', C.intelligence]].map(([id, m], i) => m ? `<section id="${id}" class="scope"><h2 class="label">${String(i + 2).padStart(2, '0')} · ${esc(m.title)}</h2><p class="approach-intro">${esc(m.intro)}</p>${steps(m.steps)}</section>` : '').join('')}
         <section id="contact">
           <p class="grey">Contact</p><h2 class="title">${esc(s.closingCTA)}</h2>
           <div class="contact-grid">

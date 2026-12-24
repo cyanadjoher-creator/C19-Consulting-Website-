@@ -532,7 +532,11 @@
       "name": "Cultural Mapping and Intelligence",
       "tags": "Cultural and competitive mapping · signal reports · research systems",
       "desc": "C19 maps the references, scenes, behaviours and technologies around a brand, then says which ones matter to it and why. The work can take the form of a map, a report, a city guide or a research system a team can go on using.",
-      "image": "/uploads/c19-cultural-map.jpg"
+      "image": "/uploads/c19-cultural-map.jpg",
+      "link": [
+        "See the full scope",
+        "/solutions#cultural-intelligence"
+      ]
     },
     {
       "num": "II",
@@ -846,7 +850,7 @@
     "footerCopyright": "© C19 Consulting, 2026",
     "footerCity": "Paris / Tokyo",
     "heroImage": "/assets/cheval.jpg",
-    "founderPhoto": "",
+    "founderPhoto": "/uploads/cyana-portrait.jpg",
     "heroVideo": "",
     "heroVideoPoster": "",
     "heroCaption": "Cultural strategy across fashion, luxury, beauty and culture",
@@ -1208,6 +1212,44 @@
       [
         "Commercial follow-up",
         "Orders, buyers and partners, then adjustments for the next season"
+      ]
+    ]
+  },
+  "intelligence": {
+    "title": "Cultural intelligence, from question to system",
+    "intro": "C19 can answer one question, or build a research system the team goes on using.",
+    "steps": [
+      [
+        "Question and scope",
+        "The decision to be made, the field, the cities and the audiences to look at"
+      ],
+      [
+        "Cultural mapping",
+        "References, scenes, figures and behaviours around the brand, placed on a map"
+      ],
+      [
+        "Competitive mapping",
+        "Where other brands stand, and the space left open"
+      ],
+      [
+        "Signals and trends",
+        "Signal reports, with what each signal means for the brand"
+      ],
+      [
+        "City and scene guides",
+        "Places, people and programmes, city by city"
+      ],
+      [
+        "Archive and iconography",
+        "Sources, visual genealogies and referenced image files"
+      ],
+      [
+        "Research systems",
+        "Archive structure, taxonomy and tools, including AI-assisted research"
+      ],
+      [
+        "Reading and recommendations",
+        "Presentation to the team, then clear directions for product, image and content"
       ]
     ]
   }
