@@ -240,3 +240,11 @@ legend{color:var(--grey);margin-bottom:10px}
   .legal dl div{grid-template-columns:1fr;gap:8px}
   .bar{gap:16px}.bar .r{gap:16px}
 }
+
+/* Justified text, hyphenated so that narrow columns keep an even colour */
+body{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.title,h1,h2,h3,.header,.footer,.filters,.bar,.chips,button,.links{hyphens:manual;-webkit-hyphens:manual}
+.header,.footer,.filters,.bar{text-align:left}
+/* short captions stay left-aligned: justified, they open gaps between words */
+.tile .cap,.svc .cap>span:not(.desc),.approach li,.row{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+.row>span:last-child{text-align:right}
