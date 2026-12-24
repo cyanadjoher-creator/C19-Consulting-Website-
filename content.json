@@ -9,7 +9,7 @@
       "location": "Paris, France",
       "status": "Delivered",
       "category": "Editorial",
-      "desc": "Conversations Archive is a series of long-form interviews with designers and artists working at the edges of the fashion system. Developed and edited by Cyana-Djoher Hadjali, the project treats the interview as primary material: a way to document creative positions and working methods as they emerge. For Newcoin Research Center, the series extended internationally through conversations with Tomikono Wigg, Louisa Gagliardi, Vitalii Akiniov and J.Kim. The work included editorial coordination, layouts and talent submissions across fashion, art and Web3.",
+      "desc": "Conversations Archive is a series of long-form interviews with designers and artists working at the edges of the fashion system. Developed and edited by Cyana-Djoher Anaïs Hadjali, the project treats the interview as primary material: a way to document creative positions and working methods as they emerge. For Newcoin Research Center, the series extended internationally through conversations with Tomikonowig, Louisa Gagliardi, Vitalii Akimov and Jenia Kim of J.Kim. The work included editorial coordination, layouts and talent submissions across fashion, art and Web3.",
       "image": "/uploads/1794953280442-p-conversations-cover.jpg",
       "cardBullets": [
         "Editorial curation",
@@ -22,29 +22,69 @@
         "/uploads/1794953280445-p-conversations-03.jpg",
         "/uploads/1794953280446-p-conversations-04.jpg",
         "/uploads/1794953280447-p-conversations-05.jpg"
-      ]
+      ],
+      "cardImage": "/assets/work/conversations.jpg",
+      "coverInGallery": 2
     },
     "p-middaia": {
       "fig": "Fig. 02",
-      "title": "Middaia: Wholesale Development & Production",
+      "title": "Middaia: Wholesale Development and Production",
       "client": "Maimoun (Brooklyn, NY), BEAMS Tokyo Harajuku, Rumor CDMX",
       "year": "Ongoing",
-      "services": "Brand book, line sheet, order sheet, stockist relations",
+      "services": "Wholesale development, brand book, line sheet, order sheet, stockist relations, shoot organisation, production coordination",
       "location": "Paris, France",
       "status": "Ongoing",
       "category": "Strategy: 360 Marketing, Brand Development & Wholesale",
-      "desc": "C19 leads wholesale development and production for Middaia, the independent label founded by Jade Nguyen Van.\n- Wholesale structuration\n- Development of the brand book, line sheet and order sheet\n- Stockist relations with Maimoun (Brooklyn, NY), BEAMS Tokyo Harajuku and Rumor CDMX\n- Follow-up logistics\n- Trunk show production, including the Maimoun trunk show in Brooklyn",
+      "desc": "Middaia is the independent jewellery label founded by Jade Nguyen Van, who makes each piece by hand in Paris. C19 leads its wholesale development and coordinates its shoots and trunk shows.",
       "image": "/uploads/1794953280448-p-middaia-cover.jpg",
       "cardBullets": [
-        "Wholesale structuration",
-        "Brand book & line sheet",
-        "Stockist relations",
-        "Trunk show production"
+        "Wholesale development",
+        "Brand book and line sheet",
+        "Trunk show production",
+        "Shoot organisation"
       ],
       "gallery": [
         "/uploads/1794953280449-p-middaia-01.jpg",
         "/uploads/1794953280450-p-middaia-02.jpg",
         "/uploads/1794953280451-p-middaia-03.jpg"
+      ],
+      "cardImage": "/assets/work/middaia.jpg",
+      "homeImage": "/uploads/1783260078439-dab31a477f50b585f9fcaf816b67f8ac.jpg",
+      "coverInGallery": true,
+      "alsoIn": [
+        "Creative Direction"
+      ],
+      "process": [
+        [
+          "Wholesale development",
+          "Structure of the offer, brand book, line sheet and order sheet."
+        ],
+        [
+          "Stockist relations",
+          "Maimoun (Brooklyn, NY), BEAMS Tokyo Harajuku and Rumor CDMX, with follow-up and logistics."
+        ],
+        [
+          "Trunk show",
+          "Production of the trunk show and press suite at Maimoun, Brooklyn, May 2025."
+        ],
+        [
+          "Shoot organisation",
+          "Creative strategy and coordination of the New York trunk show campaign. Photography: Rayan Nohra, assisted by James Krosniak."
+        ],
+        [
+          "Image development",
+          "Direction, references and creative execution, from the first idea to the delivered images."
+        ]
+      ],
+      "links": [
+        [
+          "Website",
+          "https://middaia.com/"
+        ],
+        [
+          "Instagram",
+          "https://www.instagram.com/middaia"
+        ]
       ]
     },
     "p-enami": {
@@ -52,33 +92,72 @@
       "title": "ENAMI: Brand development and wholesale",
       "client": "ENAMI",
       "year": "Ongoing",
-      "services": "Project direction, wholesale materials, showroom negotiation",
+      "services": "Strategic planning, project management, creative direction, content production, wholesale and showroom",
       "location": "Paris, France",
       "status": "Ongoing",
       "category": "Strategy: 360 Marketing, Brand Development & Wholesale",
-      "desc": "C19 works with ENAMI as an embedded brand development and wholesale partner.\n- Brand development planning and project direction: follow-up, logistics, factory liaison\n- Marketing at large\n- Buyer-facing materials: line sheet, order sheet, pricing structure, delivery terms, MOQ\n- Key achievement: negotiation and organisation of the SS26 showroom with Sabukaru (Japanese magazine), June 2025",
+      "desc": "ENAMI is the Paris label founded by Imane Medjahed. C19 works inside the project, from the first diagnosis to the launch: it sets the plan, keeps the calendar, follows production with the factory and prepares what buyers, press and customers will see.\n\nKey achievement: negotiation and organisation of the SS26 showroom with the Japanese magazine Sabukaru, June 2025.",
       "image": "/uploads/1794953280452-p-enami-cover.jpg",
       "cardBullets": [
-        "Project direction",
-        "Wholesale materials",
-        "Showroom negotiation",
-        "Marketing"
+        "Strategic planning",
+        "Project management",
+        "Creative direction",
+        "Wholesale and showroom"
       ],
       "gallery": [
         "/uploads/1794953280453-p-enami-01.jpg",
         "/uploads/1794953280454-p-enami-02.jpg"
+      ],
+      "cardImage": "/assets/work/enami.jpg",
+      "coverInGallery": true,
+      "alsoIn": [
+        "Creative Direction"
+      ],
+      "process": [
+        [
+          "Strategic planning",
+          "Diagnosis of the brand and its market, priorities by season, brand development plan."
+        ],
+        [
+          "Implementation calendar",
+          "One calendar for product, content, showroom and launch dates, with an owner and a deadline for each action."
+        ],
+        [
+          "Project management",
+          "Direction of the project from top to bottom: suppliers, factory liaison, logistics, follow-up."
+        ],
+        [
+          "Creative direction",
+          "Validation, referencing, iconography and visual research with Imane Medjahed."
+        ],
+        [
+          "Content production",
+          "Shoot planning: budget, moodboards, schedule and call sheet. Images for campaign and e-commerce."
+        ],
+        [
+          "Editorial planning",
+          "Marketing and publication plan around the collection."
+        ],
+        [
+          "Wholesale preparation",
+          "Line sheet, order sheet, pricing structure, delivery terms and minimum order quantities."
+        ],
+        [
+          "Market and sales support",
+          "Showroom negotiation, organisation and buyer follow-up."
+        ]
       ]
     },
     "p-form": {
       "fig": "Fig. 04",
-      "title": "FORM: Archive Lead & Platform Architect",
+      "title": "FORM: Archive Lead and Platform Architect",
       "client": "FORM",
       "year": "Ongoing",
       "services": "Archive development, research, editorial direction and video hosting",
       "location": "Paris, France",
       "status": "Ongoing",
       "category": "Systems Thinking & Technologies",
-      "desc": "As Archive Lead and Platform Architect, Cyana-Djoher Hadjali develops FORM's archive platform: its architecture, sourcing and the structuring of designer histories. She hosts FORM Academy, a video format on fashion designers drawn from her doctoral research, and leads editorial research and interviews.",
+      "desc": "As Archive Lead and Platform Architect, Cyana-Djoher Anaïs Hadjali develops FORM's archive platform: its architecture, sourcing and the structuring of designer histories. She hosts FORM Academy, a video format on fashion designers drawn from her doctoral research, and leads editorial research and interviews.",
       "image": "/uploads/1794953280455-p-form-cover.jpg",
       "cardBullets": [
         "Archive platform architecture",
@@ -86,7 +165,7 @@
         "FORM Academy",
         "Editorial research"
       ],
-      "featuredTitle": "FORM: Archive Lead & Platform Architect",
+      "featuredTitle": "FORM: Archive Lead and Platform Architect",
       "featuredSubtitle": "Host of FORM Academy formats, interviews",
       "gallery": [
         "/uploads/1794953280456-p-form-01.jpg",
@@ -97,6 +176,23 @@
         "/uploads/1794953280461-p-form-06.jpg",
         "/uploads/1794953280462-p-form-07.jpg",
         "/uploads/1794953280463-p-form-08.jpg"
+      ],
+      "cardImage": "/assets/work/form.jpg",
+      "coverInGallery": true,
+      "logo": "/assets/form-logo.png",
+      "links": [
+        [
+          "FORM",
+          "https://form.space/"
+        ],
+        [
+          "FORM archive",
+          "https://archive.form.space/blogs/archive"
+        ],
+        [
+          "Instagram",
+          "https://www.instagram.com/form.community"
+        ]
       ]
     },
     "p-acne": {
@@ -108,14 +204,15 @@
       "location": "Paris, France",
       "status": "Delivered",
       "category": "Production & Guest Experience",
-      "desc": "C19 supported Acne Studios' Spring/Summer 2027 (SS27) Paris Fashion Week show through VIP and celebrity guest coordination, including transfers, hair and make-up scheduling, fittings, welcome packs, hospitality and show-day arrivals. Cyana-Djoher Hadjali also coordinated the press trip to Kero AB in Pajala and Stockholm for the launch of the Acne Studios Kero Boots.\n\nAdditional services (not part of the Acne scope): event production, show production, collection coordination.",
+      "desc": "C19 supported Acne Studios' Spring/Summer 2027 (SS27) Paris Fashion Week show through VIP and celebrity guest coordination, including transfers, hair and make-up scheduling, fittings, welcome packs, hospitality and show-day arrivals. Cyana-Djoher Anaïs Hadjali also coordinated the press trip to Kero AB in Pajala and Stockholm for the launch of the Acne Studios Kero Boots.\n\nAdditional services (not part of the Acne scope): event production, show production, collection coordination.",
       "image": "/uploads/1783283504632-Capture-d-e-cran-2026-07-05-a--22.26.55.png",
       "cardBullets": [
         "VIP & guest coordination",
         "Show-day operations",
         "Transfers & scheduling"
       ],
-      "gallery": []
+      "gallery": [],
+      "cardImage": "/assets/work/acne.jpg"
     },
     "p-messika": {
       "fig": "Fig. 06",
@@ -133,11 +230,12 @@
         "Guest list management",
         "Show-day coordination"
       ],
-      "gallery": []
+      "gallery": [],
+      "cardImage": "/assets/work/messika.jpg"
     },
     "p-puig-creo": {
       "fig": "Fig. 07",
-      "title": "PUIG Creative Hub: Editorial & Cultural Mapping",
+      "title": "PUIG Creative Hub: Editorial and Cultural Mapping",
       "client": "PUIG",
       "year": "Ongoing",
       "services": "Editorial strategy, French and English copywriting, content curation and visual coordination",
@@ -152,7 +250,8 @@
         "Sourcing",
         "Brand intelligence"
       ],
-      "gallery": []
+      "gallery": [],
+      "cardImage": "/assets/work/puig.jpg"
     },
     "p-carhartt": {
       "fig": "Fig. 08",
@@ -172,7 +271,9 @@
       "gallery": [
         "/uploads/1794953280465-p-carhartt-01.jpg",
         "/uploads/1794953280466-p-carhartt-02.jpg"
-      ]
+      ],
+      "cardImage": "/assets/work/carhartt.jpg",
+      "coverInGallery": true
     },
     "p-cartier": {
       "fig": "Fig. 09",
@@ -191,26 +292,76 @@
       ],
       "gallery": [
         "/uploads/1794953280468-p-cartier-01.jpg"
-      ]
+      ],
+      "cardImage": "/assets/work/harpers.jpg",
+      "coverInGallery": true
     },
     "p-ashaalia": {
       "fig": "Fig. 10",
-      "title": "Ashaalia: 360 Marketing Direction & Creative Strategy",
-      "client": "Ashaalia",
+      "title": "ASHAALIA: 360 Marketing Direction and Creative Strategy",
+      "client": "ASHAALIA",
       "year": "2025 onward",
-      "services": "Brand audit, creative direction, Instagram management, buyer database",
-      "location": "Melbourne, Australia",
+      "services": "Brand audit, strategic planning, creative direction, content production, wholesale development",
+      "location": "Melbourne, Australia and Dubai, UAE",
       "status": "Ongoing",
       "category": "Strategy: 360 Marketing, Brand Development & Wholesale",
-      "desc": "C19 provides 360 marketing direction and creative strategy for Ashaalia.\n- Brand audit, positioning, creative direction, product copywriting, e-commerce structure, wholesale development, shoot production\n- Strategic planning\n- Production and social media management, with Instagram handled in full\n- Buyer newsletter and constitution of a buyers database\n- Key achievement: showroom negotiations, sourcing partners and agencies",
+      "desc": "ASHAALIA is a womenswear label working with hand beading, between Melbourne and Dubai. The pieces are made by a karigari atelier in Kolkata. C19 began with a brand audit and now runs the plan that came out of it: positioning, images, product copy, Instagram, retailers and showrooms.\n\nKey achievement: Paris showroom negotiations and a database of more than 240 retailers.",
       "image": "/uploads/1784000015159-DSCF2325.jpg",
       "cardBullets": [
-        "Brand audit & positioning",
+        "Brand audit and positioning",
         "Creative direction",
-        "Instagram, 100%",
-        "Buyer database"
+        "Content production",
+        "Wholesale development"
       ],
-      "gallery": []
+      "gallery": [],
+      "cardImage": "/assets/work/ashaalia.jpg",
+      "alsoIn": [
+        "Creative Direction"
+      ],
+      "process": [
+        [
+          "Strategic planning",
+          "Brand audit, positioning and season priorities."
+        ],
+        [
+          "Implementation calendar",
+          "Actions from production to launch set out by week, across collection, shoots, publications and sales."
+        ],
+        [
+          "Project management",
+          "Top-to-bottom follow-up with the founders, partners and agencies."
+        ],
+        [
+          "Brand development",
+          "Product copy across collections, e-commerce structure, brand language."
+        ],
+        [
+          "Creative direction",
+          "Visual positioning, campaign planning, shoot concepts and references."
+        ],
+        [
+          "Content production",
+          "Shoot production and oversight, asset breakdowns, Instagram handled in full."
+        ],
+        [
+          "Editorial planning",
+          "Content calendar, captions and buyer newsletter."
+        ],
+        [
+          "Wholesale preparation",
+          "Buyer-facing materials and retailer database."
+        ],
+        [
+          "Market and sales support",
+          "Retailer outreach, showroom negotiations, sourcing of partners and agencies."
+        ]
+      ],
+      "links": [
+        [
+          "Instagram",
+          "https://www.instagram.com/ash.aalia"
+        ]
+      ]
     },
     "p-palladium": {
       "fig": "Fig. 11",
@@ -230,7 +381,9 @@
       "gallery": [
         "/uploads/1794953280470-p-palladium-01.jpg",
         "/uploads/1794953280471-p-palladium-02.jpg"
-      ]
+      ],
+      "cardImage": "/assets/work/palladium.jpg",
+      "coverInGallery": true
     },
     "p-newcoin": {
       "fig": "Fig. 12",
@@ -241,7 +394,7 @@
       "location": "Paris, France",
       "status": "Delivered",
       "category": "Systems Thinking & Technologies",
-      "desc": "At Newcoin Research Center, Cyana-Djoher Hadjali worked on cultural trend analysis and editorial strategy at the intersection of fashion, aesthetics and Web3. The role included interviews with international designers and artists, editorial layouts and narrative direction.",
+      "desc": "At Newcoin Research Center, Cyana-Djoher Anaïs Hadjali worked on cultural trend analysis and editorial strategy at the intersection of fashion, aesthetics and Web3. The role included interviews with international designers and artists, editorial layouts and narrative direction.",
       "image": "/uploads/1784000985890-Capture-d-e-cran-2026-07-14-a--12.49.34.png",
       "imageA1": "/uploads/1794951232052-igexport-DA8ycHAg3aL-5.jpg",
       "imageA2": "/uploads/1794951232053-igexport-DA8ycHAg3aL-7.jpg",
@@ -253,7 +406,8 @@
         "Interviews",
         "Narrative direction"
       ],
-      "gallery": []
+      "gallery": [],
+      "cardImage": "/assets/work/newcoin.jpg"
     },
     "p-premiercri": {
       "fig": "Fig. 13",
@@ -272,19 +426,23 @@
         "Social strategy",
         "Event production"
       ],
-      "gallery": []
+      "gallery": [],
+      "cardImage": "/assets/work/badseki.jpg",
+      "alsoIn": [
+        "Creative Direction"
+      ]
     },
     "p-unhome": {
       "fig": "Fig. 14",
       "title": "UNHOME: Manifesto, Retail Experience",
-      "client": "UNHOME, collaborator with Thibault de Tony",
+      "client": "UNHOME",
       "year": "2026",
       "services": "Cultural research, manifesto writing, editorial development, invitations and guest coordination",
       "location": "Paris, France",
       "status": "In production",
       "category": "Systems Thinking & Technologies",
       "desc": "For UNHOME's Paris edition, C19 developed research and writing for a nomadic design retail concept, including a manifesto that frames design through the idea of the real home. The work also included invitations and guest coordination, bringing the project's ideas into the event experience.",
-      "image": "",
+      "image": "/assets/work/unhome-cover.jpg",
       "cardBullets": [
         "Manifesto",
         "Retail experience",
@@ -292,35 +450,106 @@
       ],
       "featuredTitle": "UNHOME: Manifesto",
       "featuredSubtitle": "Contributor to experience development",
-      "gallery": []
+      "gallery": [
+        "/uploads/unhome-film-still.jpg",
+        "/uploads/unhome-manifesto-anti-retail.jpg",
+        "/uploads/unhome-manifesto-domesticity.jpg"
+      ],
+      "cardImage": "/assets/work/unhome.jpg",
+      "collaborator": "Tibod"
+    },
+    "p-surrealist-ball": {
+      "fig": "Fig. 15",
+      "title": "FORM: Surrealist Ball",
+      "client": "FORM",
+      "year": "",
+      "services": "Iconographic research, visual genealogies, archival references, centerpiece",
+      "location": "",
+      "status": "",
+      "category": "Editorial",
+      "desc": "Iconographic research for FORM and for the centerpiece of the Surrealist Ball. Visual genealogies and archival references were assembled as research tools for FORM Academy episodes and editorial.\n- Visual research and referencing\n- Checking and captioning of sources\n- Iconographic file for the centerpiece",
+      "image": "/assets/work/surrealist.jpg",
+      "cardBullets": [
+        "Iconographic research",
+        "Centerpiece"
+      ],
+      "gallery": [],
+      "cardImage": "/assets/work/surrealist.jpg",
+      "alsoIn": [
+        "Creative Direction"
+      ],
+      "links": [
+        [
+          "FORM",
+          "https://form.space/"
+        ]
+      ]
+    },
+    "p-dirty-looks": {
+      "fig": "Fig. 16",
+      "title": "FORM: Dirty Looks at the Barbican",
+      "client": "FORM",
+      "year": "2026",
+      "services": "Interview with Karen Van Godtsenhoven and Jon Astbury",
+      "location": "",
+      "status": "",
+      "category": "Editorial",
+      "desc": "A piece for FORM on the Barbican's 'Dirty Looks' exhibition, in conversation with curators Karen Van Godtsenhoven and Jon Astbury on dirt, decay and the visible life of a garment.",
+      "image": "/uploads/1794953280416-w-form-dirty-looks-barbican-cover.jpg",
+      "cardBullets": [
+        "Interview with Karen Van Godtsenhoven and Jon Astbury"
+      ],
+      "gallery": [
+        "/uploads/1794953280417-w-form-dirty-looks-barbican-01.jpg",
+        "/uploads/1794953280418-w-form-dirty-looks-barbican-02.jpg",
+        "/uploads/1794953280419-w-form-dirty-looks-barbican-03.jpg",
+        "/uploads/1794953280420-w-form-dirty-looks-barbican-04.jpg",
+        "/uploads/1794953280421-w-form-dirty-looks-barbican-05.jpg",
+        "/uploads/1794953280422-w-form-dirty-looks-barbican-06.jpg",
+        "/uploads/1794953280423-w-form-dirty-looks-barbican-07.jpg",
+        "/uploads/1794953280424-w-form-dirty-looks-barbican-08.jpg"
+      ],
+      "cardImage": "/assets/work/barbican.jpg",
+      "coverInGallery": true,
+      "links": [
+        [
+          "FORM",
+          "https://form.space/"
+        ]
+      ]
     }
   },
   "workCategories": [
     "Strategy: 360 Marketing, Brand Development & Wholesale",
     "Systems Thinking & Technologies",
     "Production & Guest Experience",
-    "Editorial"
+    "Editorial",
+    "Creative Direction"
   ],
   "services": [
     {
       "num": "I",
-      "name": "Cultural Mapping & Intelligence",
-      "tags": "RESEARCH · SYSTEMS THINKING · AI · ICONOGRAPHY & RESEARCH",
-      "desc": "Research into the cultural forces, subcultures, behaviours, aesthetics and technologies shaping a field. C19 maps references and relationships to help teams recognise where change is happening and what it could mean for their brand, product or audience. This includes AI-assisted research systems and knowledge architectures, the approach developed with FORM, applied at large.",
-      "image": "/uploads/1783282651745-46450ed956f7df765a7a7069ab150515.jpg"
+      "name": "Cultural Mapping and Intelligence",
+      "tags": "Cultural and competitive mapping · signal reports · research systems",
+      "desc": "C19 maps the references, scenes, behaviours and technologies around a brand, then says which ones matter to it and why. The work can take the form of a map, a report, a city guide or a research system a team can go on using.",
+      "image": "/uploads/c19-cultural-map.jpg"
     },
     {
       "num": "II",
-      "name": "Brand Development",
-      "tags": "POSITIONING · BRAND ARCHITECTURE · WORLD-BUILDING · WHOLESALE · PRODUCTION",
-      "desc": "Brand development at large, from positioning to structuration. C19 defines what a brand stands for and where it belongs, builds its narrative and reference world, then structures how it reaches the market: product architecture, pricing, wholesale strategy, buyer-facing materials, and the production of shows, events and guest experiences.",
-      "image": "/uploads/1783282654725-dab31a477f50b585f9fcaf816b67f8ac.jpg"
+      "name": "Brand Development and Management",
+      "tags": "Strategic planning · brand documents · wholesale · showrooms · PR · production follow-up",
+      "desc": "C19 manages a brand from A to Z: the strategic plan, the brand book, media kit and line sheet, showroom negotiation, connections with partners and PR offices, then the follow-up of production, logistics and orders.",
+      "image": "/uploads/enami-brand-development.jpg",
+      "link": [
+        "See the full scope",
+        "/solutions#brand-management"
+      ]
     },
     {
       "num": "III",
-      "name": "Creative Direction & Archives",
-      "tags": "MOODBOARDS · CREATIVE DECKS · ASSET BREAKDOWNS · ARCHIVAL & ICONOGRAPHIC RESEARCH",
-      "desc": "Visual research and creative direction for campaigns, editorials, publications and brand experiences: moodboards, creative decks, asset breakdowns for social media and shoot references, grounded in archival and iconographic research that connects an idea to the histories and visual codes it draws on.",
+      "name": "Creative Direction and Archive Research",
+      "tags": "Shoot concepts · moodboards · iconography · archives",
+      "desc": "Campaigns, shoots and publications begin with research. C19 finds the images, garments and documents an idea comes from, builds the references and follows them through to the shoot.",
       "image": "/uploads/1794953280472-creative-direction-archives-cover.jpg",
       "gallery": [
         "/uploads/1794953280473-creative-direction-archives-01.jpg",
@@ -342,10 +571,10 @@
     },
     {
       "num": "IV",
-      "name": "Editorial, Writing & Collaborations",
-      "tags": "INTERVIEWS · LONG-FORM WRITING · EDITORIAL STRATEGY · ARTIST COLLABORATIONS",
-      "desc": "Research-led writing and content development for brands, publications and cultural organisations: interviews, long-form writing, editorial strategy, research dossiers, presentations, copywriting and cultural storytelling. C19 also works with artists, designers and independent cultural practitioners on projects that bring research, writing and creative practice together, each shaped around the practitioner, the work and the context in which it will be encountered.",
-      "image": "/uploads/1783999830059-Capture-d-e-cran-2026-07-14-a--12.27.49.png"
+      "name": "Editorial Writing and Collaboration",
+      "tags": "Interviews · essays · copy · artist collaborations",
+      "desc": "Interviews, essays, manifestos and brand copy, in French and English. Writing is treated as part of the brand system. C19 also writes with artists, designers and institutions on their own projects.",
+      "image": "/uploads/1794953280417-w-form-dirty-looks-barbican-01.jpg"
     }
   ],
   "writing": [
@@ -356,56 +585,23 @@
       "kind": "editorial",
       "title": "UNHOME: Manifesto",
       "venue": "UNHOME, Paris edition",
-      "summary": "A manifesto written for UNHOME's Paris edition, framing design through the idea of the real home, developed as part of a nomadic design retail concept."
+      "summary": "A manifesto written for UNHOME's Paris edition, framing design through the idea of the real home, developed as part of a nomadic design retail concept.",
+      "image": "/uploads/unhome-film-still.jpg",
+      "gallery": [
+        "/uploads/unhome-manifesto-anti-retail.jpg",
+        "/uploads/unhome-manifesto-domesticity.jpg"
+      ]
     },
     {
-      "slug": "w-nietzsche",
-      "num": "2025",
-      "year": "2025",
+      "slug": "w-form",
+      "num": "Ongoing",
+      "year": "Ongoing",
       "kind": "editorial",
-      "title": "Nietzsche's Shadow in Ecological Thought",
-      "venue": "Opium Philosophie, 'Ruines' issue",
-      "summary": "This essay traces Nietzsche's shadow across ecological thought, reading post-apocalyptic science fiction as a laboratory where the genealogy of morality is re-run under conditions of collapse, and where a future ethics is constructed from the ruins of the present one.",
+      "title": "FORM: Archive research, interviews and FORM Academy",
+      "venue": "FORM, Archive Lead and Platform Architect",
+      "summary": "",
       "image": "",
-      "gallery": []
-    },
-    {
-      "slug": "w-grills",
-      "num": "2025",
-      "year": "2025",
-      "kind": "editorial",
-      "title": "Grills: Smiling at the System",
-      "venue": "Cara Magazine, Mouth issue, no. 03",
-      "summary": "Published in Cara Magazine's Mouth issue, this bilingual essay traces the history of dental adornment, from Mayan gemstone inlays to Eddie Plein's custom grillz, reading grills through Barthes' fashion system as ornaments that politicise the mouth: part jewellery, part armour, a smile turned against the codes of dominant beauty.",
-      "image": "/uploads/1794953280437-w-grills-cover.jpg",
-      "gallery": [
-        "/uploads/1794953280438-w-grills-01.jpg"
-      ]
-    },
-    {
-      "slug": "w-feral",
-      "num": "2023–",
-      "year": "2023 onward",
-      "kind": "editorial",
-      "title": "FERAL: Selected Writings",
-      "venue": "Independent editorial platform",
-      "summary": "Founder and editor-in-chief. An independent editorial platform publishing essays, interviews and reflections that move between fashion, philosophy, images, technology and contemporary life.",
-      "image": "/uploads/1784088140635-Capture-d-e-cran-2026-07-15-a--13.02.11.png",
-      "gallery": []
-    },
-    {
-      "slug": "w-032c",
-      "num": "2025",
-      "year": "2025",
-      "kind": "editorial",
-      "title": "032c: Sara Choi",
-      "venue": "032c",
-      "summary": "A conversation with professional drifter Sara Choi for 032c.",
-      "image": "/uploads/1794953280434-w-032c-cover.jpg",
-      "gallery": [
-        "/uploads/1794953280435-w-032c-01.jpg",
-        "/uploads/1794953280436-w-032c-02.jpg"
-      ]
+      "href": "/work/form"
     },
     {
       "slug": "w-form-dirty-looks-barbican",
@@ -425,6 +621,13 @@
         "/uploads/1794953280422-w-form-dirty-looks-barbican-06.jpg",
         "/uploads/1794953280423-w-form-dirty-looks-barbican-07.jpg",
         "/uploads/1794953280424-w-form-dirty-looks-barbican-08.jpg"
+      ],
+      "coverInGallery": true,
+      "links": [
+        [
+          "FORM",
+          "https://form.space/"
+        ]
       ]
     },
     {
@@ -432,7 +635,7 @@
       "num": "2026",
       "year": "2026",
       "kind": "editorial",
-      "title": "FORM: Hard Copy Arles, Aaron Stern & David Campany in conversation",
+      "title": "FORM: Hard Copy Arles, Aaron Stern and David Campany in conversation",
       "venue": "Encremarket, Arles, 6-12 July 2026",
       "summary": "A conversation with Aaron Stern and David Campany for Hard Copy Arles, presented at Encremarket during the Rencontres d'Arles.",
       "image": "/uploads/1794953280425-w-form-hard-copy-arles-cover.jpg",
@@ -445,7 +648,80 @@
         "/uploads/1794953280431-w-form-hard-copy-arles-06.jpg",
         "/uploads/1794953280432-w-form-hard-copy-arles-07.jpg",
         "/uploads/1794953280433-w-form-hard-copy-arles-08.jpg"
+      ],
+      "coverInGallery": true,
+      "links": [
+        [
+          "FORM",
+          "https://form.space/"
+        ]
       ]
+    },
+    {
+      "slug": "w-grills",
+      "num": "2025",
+      "year": "2025",
+      "kind": "editorial",
+      "title": "Grills: Smiling at the System",
+      "venue": "Cara Magazine, Mouth issue, no. 03",
+      "summary": "Published in Cara Magazine's Mouth issue, this bilingual essay traces the history of dental adornment, from Mayan gemstone inlays to Eddie Plein's custom grillz, reading grills through Barthes' fashion system as ornaments that politicise the mouth: part jewellery, part armour, a smile turned against the codes of dominant beauty.",
+      "image": "/uploads/1794953280437-w-grills-cover.jpg",
+      "gallery": [
+        "/uploads/1794953280438-w-grills-01.jpg"
+      ],
+      "links": [
+        [
+          "Cara Magazine",
+          "https://cara-magazine.com/"
+        ],
+        [
+          "Instagram",
+          "https://www.instagram.com/cara__magazine/"
+        ]
+      ]
+    },
+    {
+      "slug": "w-nietzsche",
+      "num": "2025",
+      "year": "2025",
+      "kind": "editorial",
+      "title": "Nietzsche's Shadow in Ecological Thought",
+      "venue": "Opium Philosophie, 'Ruines' issue",
+      "summary": "This essay traces Nietzsche's shadow across ecological thought, reading post-apocalyptic science fiction as a laboratory where the genealogy of morality is re-run under conditions of collapse, and where a future ethics is constructed from the ruins of the present one.",
+      "image": "",
+      "gallery": []
+    },
+    {
+      "slug": "w-032c",
+      "num": "2025",
+      "year": "2025",
+      "kind": "editorial",
+      "title": "032c: Sara Choi",
+      "venue": "032c",
+      "summary": "A conversation with professional drifter Sara Choi for 032c.",
+      "image": "/uploads/1794953280434-w-032c-cover.jpg",
+      "gallery": [
+        "/uploads/1794953280435-w-032c-01.jpg",
+        "/uploads/1794953280436-w-032c-02.jpg"
+      ],
+      "coverInGallery": true,
+      "links": [
+        [
+          "Read on 032c",
+          "https://www.032c.com/blogs/culture/sara-choi-when-you-start-drifting-you-lose-fear-of-death"
+        ]
+      ]
+    },
+    {
+      "slug": "w-feral",
+      "num": "Ongoing",
+      "year": "Ongoing",
+      "kind": "editorial",
+      "title": "FERAL: Selected Writings",
+      "venue": "Independent editorial platform",
+      "summary": "Founder and editor-in-chief. An independent editorial platform publishing essays, interviews and reflections that move between fashion, philosophy, images, technology and contemporary life.",
+      "image": "/uploads/1784088140635-Capture-d-e-cran-2026-07-15-a--13.02.11.png",
+      "gallery": []
     },
     {
       "slug": "w-boro",
@@ -503,7 +779,8 @@
       "gallery": [
         "/uploads/1794953280440-w-gestures-01.jpg",
         "/uploads/1794953280441-w-gestures-02.jpg"
-      ]
+      ],
+      "coverInGallery": true
     },
     {
       "slug": "w-sustainability",
@@ -524,15 +801,15 @@
     "Carhartt WIP",
     "Middaia",
     "ENAMI",
-    "Ashaalia",
+    "ASHAALIA",
     "BADSEKI",
     "Newcoin Research Center",
     "Palladium",
     "Harper's Bazaar Turkey × Cartier"
   ],
   "collaborators": [
-    "FORM (Archive Lead & Platform Architect)",
-    "UNHOME (Collaborator, with Thibault de Tony)"
+    "FORM, Archive Lead and Platform Architect",
+    "UNHOME, collaborator"
   ],
   "featuredSlugs": [
     "p-form",
@@ -552,11 +829,11 @@
     "closingCTA": "Have a project, question or collaboration in mind?",
     "aboutIntro": "Cultural and creative strategy practice, led by a PhD candidate in aesthetics and fashion theory.",
     "aboutPara1": "C19 Consulting works with brands, organisations and creative practitioners to understand the worlds they operate in and the worlds they want to create.",
-    "aboutPara2": "Founded by Cyana-Djoher Hadjali, C19 brings cultural research, systems thinking, strategic positioning and creative direction together. The work begins with close attention to context: the histories, images, behaviours, technologies and subcultural movements shaping a field. C19 then helps clients clarify their point of view and translate it into a coherent brand narrative, identity or direction.",
+    "aboutPara2": "Founded by Cyana-Djoher Anaïs Hadjali, C19 brings cultural research, systems thinking, strategic positioning and creative direction together. The work begins with close attention to context: the histories, images, behaviours, technologies and subcultural movements shaping a field. C19 then helps clients clarify their point of view and translate it into a coherent brand narrative, identity or direction.",
     "aboutPara3": "The practice is grounded in fashion, luxury, beauty and visual culture, with a clear focus on technology, platform architecture and the cultural systems forming around them. Its work moves between long-term thinking and practical decisions, from defining a position to shaping how it is expressed through a brand, collection, campaign, publication or experience.",
     "aboutPara4": "C19 also works with artists, designers and independent cultural practitioners on research, writing, editorial and creative projects. These collaborations sit alongside client commissions and contribute to an ongoing exchange between practice and culture.",
-    "founderHeading": "Cyana-Djoher Hadjali, founder",
-    "founderPara1": "Cyana-Djoher Hadjali is a researcher and strategist working across fashion, aesthetics and cultural practice. She has extensive experience in fashion and beauty, alongside work in editorial research, archives, creative direction, brand development and fashion production.",
+    "founderHeading": "Cyana-Djoher Anaïs Hadjali, founder",
+    "founderPara1": "Cyana-Djoher Anaïs Hadjali is a researcher and strategist working across fashion, aesthetics and cultural practice. She has extensive experience in fashion and beauty, alongside work in editorial research, archives, creative direction, brand development and fashion production.",
     "founderPara2": "Her academic training spans contemporary philosophy, visual cultures and management, with graduate studies at École normale supérieure (ENS), EHESS and HEC Paris. She is a PhD candidate in aesthetics and fashion theory at Université Paris 1 Panthéon-Sorbonne and the University of Bologna, and participates in the Institut Français de la Mode's Doctoral Research Programme.",
     "founderPara3": "Her research informs C19's approach to cultural mapping, material histories, image-making and the systems through which fashion acquires meaning. It gives the practice a strong theoretical foundation while keeping its recommendations connected to the decisions creative and commercial teams need to make.",
     "howWorksHeading": "From cultural signals to clear direction",
@@ -568,10 +845,15 @@
     "footerBlurb": "C19 Consulting · Paris / Tokyo · cyana@c19consulting.com · Instagram @notcyana",
     "footerCopyright": "© C19 Consulting, 2026",
     "footerCity": "Paris / Tokyo",
-    "heroImage": "/uploads/1791551161138-Capture-d-e-cran-2026-10-09-a--15.04.45.png",
+    "heroImage": "/assets/cheval.jpg",
     "founderPhoto": "",
     "heroVideo": "",
-    "heroVideoPoster": ""
+    "heroVideoPoster": "",
+    "heroCaption": "Cultural strategy across fashion, luxury, beauty and culture",
+    "instagramUrl": "https://www.instagram.com/notcyana",
+    "linkedinUrl": "https://www.linkedin.com/in/cyana-ana%C3%AFs-hadjali-b0488521b",
+    "solutionsIntro": "Ready-to-go formats for brands, from first audit to full brand foundation and 360 marketing strategy. Fixed scope, fixed fee, delivered within one month.",
+    "c19InstagramUrl": "https://www.instagram.com/c19_consulting"
   },
   "feral": [
     {
@@ -588,7 +870,8 @@
         "/uploads/1794953280369-f-conversations-geray-mena-05.jpg",
         "/uploads/1794953280370-f-conversations-geray-mena-06.jpg",
         "/uploads/1794953280371-f-conversations-geray-mena-07.jpg"
-      ]
+      ],
+      "coverInGallery": true
     },
     {
       "slug": "f-conversations-louisa-gagliardi",
@@ -604,7 +887,8 @@
         "/uploads/1794953280361-f-conversations-louisa-gagliardi-05.jpg",
         "/uploads/1794953280362-f-conversations-louisa-gagliardi-06.jpg",
         "/uploads/1794953280363-f-conversations-louisa-gagliardi-07.jpg"
-      ]
+      ],
+      "coverInGallery": true
     },
     {
       "slug": "f-conversations-jenia-kim",
@@ -619,7 +903,8 @@
         "/uploads/1794953280376-f-conversations-jenia-kim-04.jpg",
         "/uploads/1794953280377-f-conversations-jenia-kim-05.jpg"
       ],
-      "squareCover": false
+      "squareCover": false,
+      "coverInGallery": true
     },
     {
       "slug": "f-conversations-3world-elite",
@@ -636,7 +921,8 @@
         "/uploads/1794953280384-f-conversations-3world-elite-06.jpg",
         "/uploads/1794953280385-f-conversations-3world-elite-07.jpg"
       ],
-      "squareCover": false
+      "squareCover": false,
+      "coverInGallery": true
     },
     {
       "slug": "f-thoughts-on-fashion-2",
@@ -655,7 +941,9 @@
         "/uploads/1794953280401-f-thoughts-on-fashion-2-08.jpg",
         "/uploads/1794953280402-f-thoughts-on-fashion-2-09.jpg",
         "/uploads/1794953280403-f-thoughts-on-fashion-2-10.jpg"
-      ]
+      ],
+      "homeTitle": "Thoughts on Fashion #2",
+      "coverInGallery": true
     },
     {
       "slug": "f-thoughts-on-fashion-1",
@@ -670,7 +958,8 @@
         "/uploads/1794953280390-f-thoughts-on-fashion-1-04.jpg",
         "/uploads/1794953280391-f-thoughts-on-fashion-1-05.jpg",
         "/uploads/1794953280392-f-thoughts-on-fashion-1-06.jpg"
-      ]
+      ],
+      "coverInGallery": true
     },
     {
       "slug": "f-issue-02",
@@ -718,7 +1007,8 @@
       "year": "2024",
       "summary": "Sur les héros de la science-fiction post-apocalyptique.",
       "image": "/uploads/1794951232045-igexport-CZZSD6DgcFR.jpg",
-      "gallery": []
+      "gallery": [],
+      "hidden": true
     },
     {
       "slug": "f-post-apocalyptic-fashion",
@@ -759,5 +1049,166 @@
     "w-form-hard-copy-arles",
     "w-grills",
     "w-032c"
-  ]
+  ],
+  "workOrder": [
+    "p-form",
+    "p-unhome",
+    "p-surrealist-ball",
+    "p-enami",
+    "p-ashaalia",
+    "p-middaia",
+    "p-premiercri",
+    "p-acne",
+    "p-messika",
+    "p-cartier",
+    "p-dirty-looks",
+    "p-palladium",
+    "p-carhartt",
+    "p-conversations",
+    "p-puig-creo",
+    "p-newcoin"
+  ],
+  "workCategoryLabels": {
+    "Strategy: 360 Marketing, Brand Development & Wholesale": "Marketing Strategy and Wholesale",
+    "Systems Thinking & Technologies": "System Thinking and Technologies",
+    "Production & Guest Experience": "Production and Guest Experience",
+    "Editorial": "Editorial",
+    "Creative Direction": "Creative Direction"
+  },
+  "homeFeralSlugs": [
+    "f-conversations-geray-mena",
+    "f-conversations-louisa-gagliardi",
+    "f-conversations-jenia-kim",
+    "f-thoughts-on-fashion-2",
+    "f-issue-02",
+    "f-fashion-posthumanism"
+  ],
+  "decks": [
+    {
+      "title": "Capabilities 2027",
+      "desc": "Practice, method, services, selected work and research. 26 pages.",
+      "cta": "Request capabilities deck",
+      "subject": "Consulting",
+      "placeholder": "[ Capabilities deck cover ]",
+      "image": "/uploads/deck-capabilities-cover.jpg"
+    },
+    {
+      "title": "Cultural Intelligence Deck",
+      "desc": "Research, archives and editorial: a short profile for culture and technology teams. 8 pages.",
+      "cta": "Request cultural intelligence deck",
+      "subject": "Cultural intelligence",
+      "placeholder": "[ Cultural Intelligence profile cover ]",
+      "image": "/uploads/deck-cultural-intelligence-cover.jpg"
+    }
+  ],
+  "workCategoryNotes": {
+    "Creative Direction": "Bespoke projects for brands and companies: art direction, visual research, shoots and the production that carries them out."
+  },
+  "approachIntro": "From strategy to implementation. C19 can take on one step or the whole sequence, from the first diagnosis to the launch.",
+  "approach": [
+    [
+      "Strategic planning",
+      "Audit, priorities, calendar and budget"
+    ],
+    [
+      "Cultural mapping and intelligence",
+      "Cultural and competitive maps, signal reports, research systems"
+    ],
+    [
+      "Brand development and management",
+      "Positioning, brand book, media kit, partners and PR offices, follow-up with the team"
+    ],
+    [
+      "Creative direction",
+      "Shoot concepts, visual language, campaign planning"
+    ],
+    [
+      "Archive research",
+      "Iconography, sources, visual genealogies"
+    ],
+    [
+      "Editorial writing and collaboration",
+      "Interviews, essays, brand and product copy"
+    ],
+    [
+      "Production and implementation",
+      "Suppliers, production follow-up, logistics, shows, events and guest experience"
+    ],
+    [
+      "Content production",
+      "Shoots, asset breakdowns, social media, publication calendar"
+    ],
+    [
+      "Wholesale and market development",
+      "Line sheets, buyer database, showroom negotiation, trunk shows, sales follow-up"
+    ]
+  ],
+  "legal": [
+    [
+      "Publisher",
+      "C19 Consulting, SASU registered in Paris, SIREN 990 020 406. 75009 Paris."
+    ],
+    [
+      "Publication director",
+      "Anaïs Hadjali, also known as Cyana-Djoher Hadjali, Présidente."
+    ],
+    [
+      "Contact",
+      "cyana@c19consulting.com"
+    ],
+    [
+      "Hosting",
+      "Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, United States."
+    ],
+    [
+      "Intellectual property",
+      "Texts, images and documents on this site belong to C19 Consulting or to their authors and are reproduced with permission. Any reuse requires prior written consent."
+    ],
+    [
+      "Personal data",
+      "Data sent through the contact form is used only to answer your request and is not shared. You can ask for access, correction or deletion at any time by email."
+    ],
+    [
+      "Cookies",
+      "This site uses no advertising cookies and no audience measurement tool."
+    ]
+  ],
+  "management": {
+    "title": "Brand management, from A to Z",
+    "intro": "C19 can run the whole chain for a brand, or join at the step where help is needed.",
+    "steps": [
+      [
+        "Strategic planning",
+        "Audit, positioning, priorities, budget and calendar, season by season"
+      ],
+      [
+        "Brand documents",
+        "Brand book, media kit, line sheet, order sheet and any other document the brand needs"
+      ],
+      [
+        "Production follow-up",
+        "Supplier and factory liaison, deadlines, logistics and deliveries"
+      ],
+      [
+        "Wholesale",
+        "Price structure, delivery terms, buyer database and retailer outreach"
+      ],
+      [
+        "Showrooms and partners",
+        "Search, negotiation and coordination with showrooms, agencies and partners"
+      ],
+      [
+        "Press and PR offices",
+        "Connections with PR offices, briefs and follow-up"
+      ],
+      [
+        "Content and launch",
+        "Shoots, publication calendar, events and trunk shows"
+      ],
+      [
+        "Commercial follow-up",
+        "Orders, buyers and partners, then adjustments for the next season"
+      ]
+    ]
+  }
 }
