@@ -248,3 +248,4 @@ body{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 /* short captions stay left-aligned: justified, they open gaps between words */
 .tile .cap,.svc .cap>span:not(.desc),.approach li,.row{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 .row>span:last-child{text-align:right}
+.title{text-align:left}
