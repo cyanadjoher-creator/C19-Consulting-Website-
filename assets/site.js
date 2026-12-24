@@ -64,7 +64,7 @@
     return ['', `
       <h1 class="skip">C19 Consulting</h1>
       <section class="hero">
-        <a href="/information" aria-label="Information">${img(s.heroImage, '', true)}</a>
+        <a class="cheval" href="/information" aria-label="Information">${img(s.heroImage, '', true)}</a>
         <div class="hero-cap"><p>${esc(s.heroCaption)}</p><a href="/information">&gt; Information</a></div>
       </section>
       <section class="intro"><p>About</p><p>${esc(s.heroHeadline)} ${esc(s.selectedWorkIntro)}</p></section>
@@ -77,7 +77,7 @@
       <section class="home-sec services">
         <div class="sec-head"><h2>What C19 does</h2><a href="/information">&gt; Information</a></div>
         <div class="grid">${C.services.map(v => `
-          <div class="tile"><span class="im">${img(v.image)}</span>
+          <div class="svc"><span class="im">${img(v.image)}</span>
             <div class="cap"><span>${esc(v.name)}</span><span>${esc(v.tags)}</span><span class="desc">${esc(v.desc)}</span></div></div>`).join('')}</div>
       </section>
       <section class="home-sec">
@@ -120,7 +120,7 @@
             ${rows.length ? `<dl class="meta">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
             <p class="body">${esc(body)}</p></div>
         </div>
-        ${gallery(e).length ? `<div class="gallery">${gallery(e).map(u => img(u)).join('')}</div>` : ''}
+        ${gallery(e).length ? `<div class="gallery${back[0] === '/work' ? ' small' : ''}">${gallery(e).map(u => img(u)).join('')}</div>` : ''}
       </article>`];
   }
 
