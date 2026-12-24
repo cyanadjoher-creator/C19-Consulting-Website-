@@ -32,6 +32,7 @@
 
   /* ---------- shared parts ---------- */
   const links = list => (list || []).map(([t, u]) => `<a class="under" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('');
+  const steps = list => `<ol class="approach">${(list || []).map(([t, x], i) => `<li><span>${String(i + 1).padStart(2, '0')}</span><span>${esc(t)}</span><span>${esc(x)}</span></li>`).join('')}</ol>`;
   const social = (url, text) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${text}</a>` : `<span>${text}</span>`;
 
   function renderHeader(path) {
@@ -81,9 +82,9 @@
         <div class="sec-head"><h2>What C19 Consulting does</h2><a href="/information">&gt; Information</a></div>
         <div class="grid">${C.services.map(v => `
           <div class="svc"><span class="im">${img(v.image)}</span>
-            <div class="cap"><span>${esc(v.name)}</span><span>${esc(v.tags)}</span><span class="desc">${esc(v.desc)}</span></div></div>`).join('')}</div>
+            <div class="cap"><span>${esc(v.name)}</span><span>${esc(v.tags)}</span><span class="desc">${esc(v.desc)}</span>${v.link ? `<a class="more" href="${esc(v.link[1])}">&gt; ${esc(v.link[0])}</a>` : ''}</div></div>`).join('')}</div>
         <p class="approach-intro">${esc(C.approachIntro)}</p>
-        <ol class="approach">${(C.approach || []).map(([t, x], i) => `<li><span>${String(i + 1).padStart(2, '0')}</span><span>${esc(t)}</span><span>${esc(x)}</span></li>`).join('')}</ol>
+        ${steps(C.approach)}
       </section>
       <section class="home-sec">
         <div class="sec-head"><h2>Writing and research</h2><a href="/writing">&gt; View all</a></div>
@@ -185,6 +186,7 @@
         <h2 class="label">01 · On request</h2>
         <div class="decks">${(C.decks || []).map((d, i) => `
           <section class="deck"><div class="im">${d.image ? img(d.image, d.title) : esc(d.placeholder)}</div><h3>${esc(d.title)}</h3><p>${esc(d.desc)}</p><a class="under" href="#contact" data-deck="${i}">&gt; ${esc(d.cta)}</a></section>`).join('')}</div>
+        ${C.management ? `<section id="brand-management"><h2 class="label">02 · ${esc(C.management.title)}</h2><p class="approach-intro">${esc(C.management.intro)}</p>${steps(C.management.steps)}</section>` : ''}
         <section id="contact">
           <p class="grey">Contact</p><h2 class="title">${esc(s.closingCTA)}</h2>
           <div class="contact-grid">

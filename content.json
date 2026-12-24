@@ -537,9 +537,13 @@
     {
       "num": "II",
       "name": "Brand Development and Management",
-      "tags": "Audit · positioning · pricing · wholesale · day-to-day management",
-      "desc": "C19 starts with an audit, defines where the brand stands, then organises how it reaches the market: product and price architecture, line sheets, showroom, calendar. It can also stay and manage the plan with the team.",
-      "image": "/uploads/enami-brand-development.jpg"
+      "tags": "Strategic planning · brand documents · wholesale · showrooms · PR · production follow-up",
+      "desc": "C19 manages a brand from A to Z: the strategic plan, the brand book, media kit and line sheet, showroom negotiation, connections with partners and PR offices, then the follow-up of production, logistics and orders.",
+      "image": "/uploads/enami-brand-development.jpg",
+      "link": [
+        "See the full scope",
+        "/solutions#brand-management"
+      ]
     },
     {
       "num": "III",
@@ -1086,7 +1090,7 @@
       "cta": "Request capabilities deck",
       "subject": "Consulting",
       "placeholder": "[ Capabilities deck cover ]",
-      "image": ""
+      "image": "/uploads/deck-capabilities-cover.jpg"
     },
     {
       "title": "Cultural Intelligence Deck",
@@ -1094,7 +1098,7 @@
       "cta": "Request cultural intelligence deck",
       "subject": "Cultural intelligence",
       "placeholder": "[ Cultural Intelligence profile cover ]",
-      "image": ""
+      "image": "/uploads/deck-cultural-intelligence-cover.jpg"
     }
   ],
   "workCategoryNotes": {
@@ -1112,7 +1116,7 @@
     ],
     [
       "Brand development and management",
-      "Positioning, product and price architecture, follow-up with the team"
+      "Positioning, brand book, media kit, partners and PR offices, follow-up with the team"
     ],
     [
       "Creative direction",
@@ -1128,7 +1132,7 @@
     ],
     [
       "Production and implementation",
-      "Suppliers, schedules, shows, events and guest experience"
+      "Suppliers, production follow-up, logistics, shows, events and guest experience"
     ],
     [
       "Content production",
@@ -1136,7 +1140,7 @@
     ],
     [
       "Wholesale and market development",
-      "Line sheets, buyer database, showroom, trunk shows, sales follow-up"
+      "Line sheets, buyer database, showroom negotiation, trunk shows, sales follow-up"
     ]
   ],
   "legal": [
@@ -1168,5 +1172,43 @@
       "Cookies",
       "[à compléter selon l'outil de mesure d'audience utilisé]"
     ]
-  ]
+  ],
+  "management": {
+    "title": "Brand management, from A to Z",
+    "intro": "C19 can run the whole chain for a brand, or join at the step where help is needed.",
+    "steps": [
+      [
+        "Strategic planning",
+        "Audit, positioning, priorities, budget and calendar, season by season"
+      ],
+      [
+        "Brand documents",
+        "Brand book, media kit, line sheet, order sheet and any other document the brand needs"
+      ],
+      [
+        "Production follow-up",
+        "Supplier and factory liaison, deadlines, logistics and deliveries"
+      ],
+      [
+        "Wholesale",
+        "Price structure, delivery terms, buyer database and retailer outreach"
+      ],
+      [
+        "Showrooms and partners",
+        "Search, negotiation and coordination with showrooms, agencies and partners"
+      ],
+      [
+        "Press and PR offices",
+        "Connections with PR offices, briefs and follow-up"
+      ],
+      [
+        "Content and launch",
+        "Shoots, publication calendar, events and trunk shows"
+      ],
+      [
+        "Commercial follow-up",
+        "Orders, buyers and partners, then adjustments for the next season"
+      ]
+    ]
+  }
 }
