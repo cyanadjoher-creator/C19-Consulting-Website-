@@ -57,11 +57,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .footer-base .soc{grid-column:4;display:flex;justify-content:flex-end;gap:14px}
 
 /* Home */
-.hero{min-height:80vh;padding-bottom:48px;text-align:center}
-.hero-cap{padding:28px var(--pad) 0}
+.hero{text-align:center}
+.hero-cap{padding:20px var(--pad) 0}
 .hero-cap a{display:inline-block;margin-top:4px;color:var(--grey)}
 .intro,.w-intro{display:grid;grid-template-columns:repeat(4,1fr);column-gap:var(--gap);padding:0 var(--pad)}
-.intro{margin-top:48px}
+.intro{margin-top:72px}
+.intro + .home-sec{margin-top:112px}
 .intro p + p,.w-intro p + p{grid-column:2/5;max-width:520px}
 .sec-head{display:flex;justify-content:space-between;padding:0 var(--pad);margin-bottom:20px}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px var(--gap);padding:0 var(--pad)}
@@ -77,6 +78,13 @@ a.tile:hover .cap>span:first-child{text-decoration:underline;text-underline-offs
 .services .grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:48px}
 .svc{display:grid;grid-template-columns:129px minmax(0,400px);gap:var(--gap);align-items:start}
 .svc .im{aspect-ratio:3/4}
+.approach-intro{margin:72px 0 20px;padding:0 var(--pad);max-width:520px}
+.approach{list-style:none;border-bottom:1px solid var(--line)}
+.approach li{display:grid;grid-template-columns:104px minmax(0,508fr) minmax(0,588fr);border-top:1px solid var(--line);padding:11px var(--pad) 12px;color:var(--grey)}
+.approach li>span:nth-child(2){color:var(--ink);padding-right:24px}
+.im{position:relative}
+.im .logo{position:absolute;left:6%;bottom:6%;width:21%;height:auto;object-fit:contain}
+.detail .logo{width:52px;height:auto;margin-bottom:24px}
 .six{grid-template-columns:repeat(6,minmax(0,1fr))}
 .cta{padding:160px var(--pad) 0}
 .cta p + p{max-width:460px;margin-top:8px}
@@ -91,6 +99,7 @@ a.tile:hover .cap>span:first-child{text-decoration:underline;text-underline-offs
 .filters{display:flex;flex-wrap:wrap;gap:4px 16px;padding:20px var(--pad) 0;color:var(--grey)}
 .filters [aria-current]{color:var(--ink);text-decoration:underline;text-underline-offset:2px}
 .filters[hidden]{display:none}
+.note{padding:32px var(--pad) 0;max-width:520px}
 .work{margin-top:48px;row-gap:64px}
 .work .im{background:#fff}
 
@@ -115,8 +124,10 @@ a.row:hover{text-decoration:none;background:#fafafa}
 .detail .cover img{width:100%;height:auto;aspect-ratio:auto 3/4}
 .detail .title{margin:12px 0 40px}
 .detail .body{white-space:pre-line;line-height:1.45;margin-top:24px}
+.detail .process{margin:40px 0 12px}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:32px}
 .meta{border-top:1px solid var(--line-soft)}
-.meta div{display:grid;grid-template-columns:120px 1fr;padding:11px 0;border-bottom:1px solid var(--line-soft)}
+.meta div{display:grid;grid-template-columns:150px 1fr;column-gap:12px;padding:11px 0;border-bottom:1px solid var(--line-soft)}
 .meta dt{color:var(--grey)}
 .gallery{display:grid;grid-template-columns:1fr 1fr;margin-top:96px;row-gap:24px;align-items:start}
 .gallery.small{grid-template-columns:repeat(3,1fr);column-gap:var(--gap)}
@@ -186,6 +197,10 @@ legend{color:var(--grey);margin-bottom:10px}
   .row{grid-template-columns:64px minmax(0,1fr) minmax(0,1fr) 90px}
 }
 @media (max-width:760px){
+  .intro{margin-top:56px}
+  .intro + .home-sec{margin-top:80px}
+  .approach li{grid-template-columns:68px minmax(0,1fr)}
+  .approach li>span:last-child{grid-column:2}
   .brand{margin-right:0}
   .menu-btn{display:block;padding:12px 0 12px 24px}
   .nav{display:none;position:absolute;top:var(--header);left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px var(--pad) 24px;border-bottom:1px solid var(--line)}
@@ -206,7 +221,7 @@ legend{color:var(--grey);margin-bottom:10px}
   .footer-cols{grid-template-columns:1fr 1fr;row-gap:32px;padding-bottom:40px}
   .footer-base{grid-template-columns:1fr 1fr;row-gap:8px;padding-top:0}
   .footer-base .soc{grid-column:1;justify-content:flex-start}
-  .row{grid-template-columns:52px minmax(0,1fr)}
+  .row{grid-template-columns:68px minmax(0,1fr)}
   .row>span:nth-child(2){padding-right:0}
   .row>span:nth-child(3){grid-column:2}
   .row>span:last-child{display:none}

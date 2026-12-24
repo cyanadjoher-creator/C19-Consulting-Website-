@@ -5,6 +5,7 @@
   'use strict';
 
   const EMAIL = 'cyana@c19consulting.com';
+  const NAME = 'Cyana-Djoher Anaïs Hadjali';
   const $ = (s, r = document) => r.querySelector(s);
   const main = $('#main'), header = $('#header'), footer = $('#footer');
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -26,9 +27,11 @@
   const feral = () => (C.feral || []).filter(f => !f.hidden);
   const writing = () => (C.writing || []).filter(w => !w.hidden);
   const label = cat => (C.workCategoryLabels || {})[cat] || cat;
+  const inCat = (p, cat) => p.category === cat || (p.alsoIn || []).includes(cat);
   const gallery = e => (e.gallery || []).slice(Number(e.coverInGallery) || 0);
 
   /* ---------- shared parts ---------- */
+  const links = list => (list || []).map(([t, u]) => `<a class="under" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('');
   const social = (url, text) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${text}</a>` : `<span>${text}</span>`;
 
   function renderHeader(path) {
@@ -48,9 +51,9 @@
     const s = C.site;
     footer.innerHTML = `
       <div class="footer-cols">
-        <div><h2>Contact</h2><ul><li><a href="mailto:${EMAIL}">${EMAIL}</a></li><li>${social(s.instagramUrl, 'Instagram')}</li><li>${social(s.linkedinUrl, 'LinkedIn')}</li></ul></div>
+        <div><h2>Contact</h2><ul><li><a href="mailto:${EMAIL}">${EMAIL}</a></li><li>${social(s.instagramUrl, 'Instagram, @notcyana')}</li><li>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</li></ul></div>
         <div><h2>Index</h2><ul>${NAV.slice(1).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></div>
-        <div><h2>Studio</h2><ul><li>C19 Consulting</li><li>5 rue Gérando, 75009 Paris</li><li>Paris / Tokyo</li></ul></div>
+        <div><h2>Studio</h2><ul><li>C19 Consulting</li><li>75009 Paris</li><li>Paris / Tokyo</li></ul></div>
         <div><h2>Company</h2><ul><li><a href="/legal">Legal notice</a></li><li><a href="/writing#feral">FERAL.20290719</a></li></ul></div>
       </div>
       <div class="footer-base"><span>Based in: Paris / Tokyo</span><span>© 2026 C19 Consulting</span><span class="soc">${social(s.instagramUrl, 'IG')}${social(s.linkedinUrl, 'LI')}</span></div>`;
@@ -71,14 +74,16 @@
       <section class="home-sec">
         <div class="sec-head"><h2>Selected work</h2><a href="/work">&gt; View all</a></div>
         <div class="grid">${work.map(p => `
-          <a class="tile" href="/work/${short(p.slug)}"><span class="im">${img(p.homeImage || p.image)}</span>
+          <a class="tile" href="/work/${short(p.slug)}"><span class="im">${img(p.homeImage || p.image)}${p.logo ? `<img class="logo" src="${esc(p.logo)}" alt="">` : ''}</span>
             <span class="cap"><span>${esc(p.featuredTitle || p.title)}</span><span>${esc(p.featuredSubtitle || [p.client, p.year].filter(Boolean).join(', '))}</span></span></a>`).join('')}</div>
       </section>
       <section class="home-sec services">
-        <div class="sec-head"><h2>What C19 does</h2><a href="/information">&gt; Information</a></div>
+        <div class="sec-head"><h2>What C19 Consulting does</h2><a href="/information">&gt; Information</a></div>
         <div class="grid">${C.services.map(v => `
           <div class="svc"><span class="im">${img(v.image)}</span>
             <div class="cap"><span>${esc(v.name)}</span><span>${esc(v.tags)}</span><span class="desc">${esc(v.desc)}</span></div></div>`).join('')}</div>
+        <p class="approach-intro">${esc(C.approachIntro)}</p>
+        <ol class="approach">${(C.approach || []).map(([t, x], i) => `<li><span>${String(i + 1).padStart(2, '0')}</span><span>${esc(t)}</span><span>${esc(x)}</span></li>`).join('')}</ol>
       </section>
       <section class="home-sec">
         <div class="sec-head"><h2>Writing and research</h2><a href="/writing">&gt; View all</a></div>
@@ -91,23 +96,24 @@
       </section>`];
   }
 
-  /* Sorting: "colour" is the hand-set order, light to dark. */
+  /* Sorting: "selection" is the hand-set order (workOrder). */
   function work(params) {
     const all = projects(), cats = C.workCategories;
     const cat = cats[Number(params.get('category')) - 1];
     const az = params.get('sort') === 'name';
-    let list = cat ? all.filter(p => p.category === cat) : all;
+    let list = cat ? all.filter(p => inCat(p, cat)) : all;
     if (az) list = [...list].sort((a, b) => a.title.localeCompare(b.title));
     const url = (c, sort) => { const q = new URLSearchParams(); if (c) q.set('category', c); if (sort) q.set('sort', 'name'); return '/work' + (String(q) ? '?' + q : ''); };
     const cur = cat ? cats.indexOf(cat) + 1 : 0;
-    const f = (i, name, n) => `<a href="${url(i, az)}" data-keep${i === cur ? ' aria-current="true"' : ''}>${esc(name)} (${n})</a>`;
+    const f = (i, name) => `<a href="${url(i, az)}" data-keep${i === cur ? ' aria-current="true"' : ''}>${esc(name)}</a>`;
     return ['Work', `
-      <div class="bar"><h1>Work</h1><span class="grey">${list.length} project${list.length === 1 ? '' : 's'}</span>
-        <span class="r"><a class="grey" href="${url(cur, !az)}" data-keep>Sort by: ${az ? 'name' : 'colour'}</a><button type="button" data-filter aria-expanded="true">Filter</button></span></div>
-      <nav class="filters" aria-label="Filter projects">${f(0, 'All', all.length)}${cats.map((c, i) => f(i + 1, label(c), all.filter(p => p.category === c).length)).join('')}</nav>
+      <div class="bar"><h1>Work</h1>
+        <span class="r"><a class="grey" href="${url(cur, !az)}" data-keep>Sort by: ${az ? 'name' : 'selection'}</a><button type="button" data-filter aria-expanded="true">Filter</button></span></div>
+      <nav class="filters" aria-label="Filter projects">${f(0, 'All')}${cats.map((c, i) => f(i + 1, label(c))).join('')}</nav>
+      ${cat && (C.workCategoryNotes || {})[cat] ? `<p class="note">${esc(C.workCategoryNotes[cat])}</p>` : ''}
       <div class="grid work">${list.map((p, i) => `
         <a class="tile" href="/work/${short(p.slug)}"><span class="im">${img(p.cardImage || p.image, '', i < 4)}</span>
-          <span class="cap"><span>${esc(p.title)}</span><span>${esc(label(p.category))}</span><span class="bul">${esc((p.cardBullets || []).join(', '))}</span></span></a>`).join('')}</div>`];
+          <span class="cap"><span>${esc(p.title)}</span><span>${esc(label(cat || p.category))}</span><span class="bul">${esc((p.cardBullets || []).join(', '))}</span></span></a>`).join('')}</div>`];
   }
 
   function detail(e, back, kind, rows, body) {
@@ -116,9 +122,11 @@
         <a class="grey" href="${back[0]}" data-back>← Back to ${back[1]}</a>
         <div class="detail">
           <div class="cover"${e.image ? '' : ' style="aspect-ratio:3/4"'}>${img(e.image, e.title, true)}</div>
-          <div><p class="grey">${esc(kind)}</p><h1 class="title">${esc(e.title)}</h1>
+          <div>${e.logo ? `<img class="logo" src="${esc(e.logo)}" alt="FORM">` : ''}<p class="grey">${esc(kind)}</p><h1 class="title">${esc(e.title)}</h1>
             ${rows.length ? `<dl class="meta">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
-            <p class="body">${esc(body)}</p></div>
+            <p class="body">${esc(body)}</p>
+            ${(e.process || []).length ? `<h2 class="process">Process</h2><dl class="meta">${e.process.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
+            ${(e.links || []).length ? `<p class="links">${links(e.links)}</p>` : ''}</div>
         </div>
         ${gallery(e).length ? `<div class="gallery${back[0] === '/work' ? ' small' : ''}">${gallery(e).map(u => img(u)).join('')}</div>` : ''}
       </article>`];
@@ -127,25 +135,25 @@
   function project(s) {
     const p = byShort(projects(), s);
     if (!p) return missing();
-    const rows = [['Client', p.client], ['Year', p.year], ['Services', p.services], ['Location', p.location], ['Status', p.status]].filter(r => r[1]);
-    return detail(p, ['/work', 'work'], label(p.category), rows, p.desc);
+    const rows = [['Client', p.client], ['Collaborator', p.collaborator], ['Year', p.year], ['Services', p.services], ['Location', p.location], ['Status', p.status]].filter(r => r[1]);
+    return detail(p, ['/work', 'work'], [p.category, ...(p.alsoIn || [])].map(label).join(', '), rows, p.desc);
   }
 
   function piece(s) {
     const f = byShort(feral(), s);
     if (f) return detail(f, ['/writing#feral', 'FERAL.20290719'], 'Article', f.year ? [['Year', f.year]] : [], f.summary);
-    const w = byShort(writing(), s);
+    const w = byShort(writing().filter(x => !x.href), s);
     if (!w) return missing();
     return detail(w, ['/writing', 'writing and research'], w.kind === 'research' ? 'Research' : 'Editorial work', [['Published', w.venue], ['Year', w.year]].filter(r => r[1]), w.summary);
   }
 
   function writingPage() {
     const rows = kind => writing().filter(w => (w.kind === 'research') === (kind === 'research')).map(w => `
-      <li><a class="row" href="${w.slug === 'w-feral' ? '#feral' : '/writing/' + short(w.slug)}"><span>${esc(w.num)}</span><span>${esc(w.title)}</span><span>${esc(w.venue)}</span><span>${esc(w.year)}</span></a></li>`).join('');
+      <li><a class="row" href="${w.href || (w.slug === 'w-feral' ? '#feral' : '/writing/' + short(w.slug))}"><span>${esc(w.num)}</span><span>${esc(w.title)}</span><span>${esc(w.venue)}</span><span>${esc(w.year)}</span></a></li>`).join('');
     return ['Writing and research', `
-      <section class="w-intro"><p><span>Writing and research</span><span class="grey">2023–</span></p><p>${esc(C.site.writingIntro)}</p></section>
+      <section class="w-intro"><p><span>Writing and research</span></p><p>${esc(C.site.writingIntro)}</p></section>
       <section class="rows"><h2>Editorial work</h2><ul>${rows('editorial')}</ul></section>
-      <section class="feral" id="feral"><h2><span>FERAL.20290719</span><span class="grey">Independent editorial, 2023–</span></h2>
+      <section class="feral" id="feral"><h2><span>FERAL.20290719</span><span class="grey">Independent editorial</span></h2>
         <div class="grid">${feral().map(f => `
           <a class="tile" href="/writing/${short(f.slug)}"><span class="im">${img(f.image)}</span><span class="cap"><span>${esc(f.title)}</span><span>${esc(f.year)}</span></span></a>`).join('')}</div></section>
       <section class="rows" style="margin-top:84px"><h2>PhD research, communication and speaking</h2><ul>${rows('research')}</ul></section>`];
@@ -160,10 +168,10 @@
         <div class="cols">
           <section class="txt"><div class="rule lined"></div><h2>About</h2>${ps(['aboutPara1', 'aboutPara2', 'aboutPara3', 'aboutPara4'])}</section>
           <section><h2 class="lined">Selected clients</h2>${li(C.clients)}
-            <h2 class="lined roles">Ongoing roles</h2><p class="grey" style="margin-top:20px">Projects Cyana-Djoher Hadjali works within, not only for.</p>${li(C.collaborators)}</section>
+            <h2 class="lined roles">Ongoing roles</h2><p class="grey" style="margin-top:20px">Projects Cyana-Djoher Anaïs Hadjali works within, not only for.</p>${li(C.collaborators)}</section>
         </div>
         <section class="founder"><div class="txt"><h2 class="lined">${esc(s.founderHeading)}</h2>${ps(['founderPara1', 'founderPara2', 'founderPara3'])}</div>
-          <div class="pic">${img(s.founderPhoto, 'Cyana-Djoher Hadjali')}</div></section>
+          <div class="pic">${img(s.founderPhoto, 'Cyana-Djoher Anaïs Hadjali')}</div></section>
         <p class="closing">For consulting, editorial and creative collaborations, contact<br><a href="mailto:${EMAIL}">${EMAIL}</a>.</p>
       </div>`];
   }
@@ -180,8 +188,8 @@
         <section id="contact">
           <p class="grey">Contact</p><h2 class="title">${esc(s.closingCTA)}</h2>
           <div class="contact-grid">
-            <div class="st"><h3>Studio</h3><p>C19 Consulting<br>5 rue Gérando, 75009 Paris</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p>
-              <p>${social(s.instagramUrl, 'Instagram @notcyana')}<br>${social(s.linkedinUrl, 'LinkedIn')}</p><p class="grey">Paris / Tokyo. Replies within five working days.</p></div>
+            <div class="st"><h3>Studio</h3><p>C19 Consulting<br>75009 Paris</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p>
+              <p>${social(s.instagramUrl, 'Instagram, @notcyana')}<br>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</p><p class="grey">Paris / Tokyo. Replies within five working days.</p></div>
             <form data-form="contact"><h3>Write to C19</h3>
               <label class="field">Name<input name="name" autocomplete="name" required></label>
               <label class="field">Company / organisation<input name="company" autocomplete="organization"></label>
