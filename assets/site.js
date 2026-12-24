@@ -51,7 +51,7 @@
     const s = C.site;
     footer.innerHTML = `
       <div class="footer-cols">
-        <div><h2>Contact</h2><ul><li><a href="mailto:${EMAIL}">${EMAIL}</a></li><li>${social(s.instagramUrl, 'Instagram, @notcyana')}</li><li>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</li></ul></div>
+        <div><h2>Contact</h2><ul><li><a href="mailto:${EMAIL}">${EMAIL}</a></li><li>${social(s.c19InstagramUrl, 'Instagram, @c19_consulting')}</li><li>${social(s.instagramUrl, 'Instagram, @notcyana')}</li><li>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</li></ul></div>
         <div><h2>Index</h2><ul>${NAV.slice(1).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></div>
         <div><h2>Studio</h2><ul><li>C19 Consulting</li><li>75009 Paris</li><li>Paris / Tokyo</li></ul></div>
         <div><h2>Company</h2><ul><li><a href="/legal">Legal notice</a></li><li><a href="/writing#feral">FERAL.20290719</a></li></ul></div>
@@ -189,7 +189,7 @@
           <p class="grey">Contact</p><h2 class="title">${esc(s.closingCTA)}</h2>
           <div class="contact-grid">
             <div class="st"><h3>Studio</h3><p>C19 Consulting<br>75009 Paris</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p>
-              <p>${social(s.instagramUrl, 'Instagram, @notcyana')}<br>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</p><p class="grey">Paris / Tokyo. Replies within five working days.</p></div>
+              <p>${social(s.c19InstagramUrl, 'Instagram, @c19_consulting')}<br>${social(s.instagramUrl, 'Instagram, @notcyana')}<br>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</p><p class="grey">Paris / Tokyo. Replies within five working days.</p></div>
             <form data-form="contact"><h3>Write to C19</h3>
               <label class="field">Name<input name="name" autocomplete="name" required></label>
               <label class="field">Company / organisation<input name="company" autocomplete="organization"></label>

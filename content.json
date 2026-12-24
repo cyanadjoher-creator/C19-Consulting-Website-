@@ -450,9 +450,13 @@
       ],
       "featuredTitle": "UNHOME: Manifesto",
       "featuredSubtitle": "Contributor to experience development",
-      "gallery": [],
+      "gallery": [
+        "/uploads/unhome-film-still.jpg",
+        "/uploads/unhome-manifesto-anti-retail.jpg",
+        "/uploads/unhome-manifesto-domesticity.jpg"
+      ],
       "cardImage": "/assets/work/unhome.jpg",
-      "collaborator": "Thibod"
+      "collaborator": "Tibod"
     },
     "p-surrealist-ball": {
       "fig": "Fig. 15",
@@ -528,14 +532,14 @@
       "name": "Cultural Mapping and Intelligence",
       "tags": "Cultural and competitive mapping · signal reports · research systems",
       "desc": "C19 maps the references, scenes, behaviours and technologies around a brand, then says which ones matter to it and why. The work can take the form of a map, a report, a city guide or a research system a team can go on using.",
-      "image": "/uploads/1794953280363-f-conversations-louisa-gagliardi-07.jpg"
+      "image": "/uploads/c19-cultural-map.jpg"
     },
     {
       "num": "II",
       "name": "Brand Development and Management",
       "tags": "Audit · positioning · pricing · wholesale · day-to-day management",
       "desc": "C19 starts with an audit, defines where the brand stands, then organises how it reaches the market: product and price architecture, line sheets, showroom, calendar. It can also stay and manage the plan with the team.",
-      "image": "/uploads/1794953280453-p-enami-01.jpg"
+      "image": "/uploads/enami-brand-development.jpg"
     },
     {
       "num": "III",
@@ -566,7 +570,7 @@
       "name": "Editorial Writing and Collaboration",
       "tags": "Interviews · essays · copy · artist collaborations",
       "desc": "Interviews, essays, manifestos and brand copy, in French and English. Writing is treated as part of the brand system. C19 also writes with artists, designers and institutions on their own projects.",
-      "image": "/uploads/1794953280423-w-form-dirty-looks-barbican-07.jpg"
+      "image": "/uploads/1794953280417-w-form-dirty-looks-barbican-01.jpg"
     }
   ],
   "writing": [
@@ -577,7 +581,12 @@
       "kind": "editorial",
       "title": "UNHOME: Manifesto",
       "venue": "UNHOME, Paris edition",
-      "summary": "A manifesto written for UNHOME's Paris edition, framing design through the idea of the real home, developed as part of a nomadic design retail concept."
+      "summary": "A manifesto written for UNHOME's Paris edition, framing design through the idea of the real home, developed as part of a nomadic design retail concept.",
+      "image": "/uploads/unhome-film-still.jpg",
+      "gallery": [
+        "/uploads/unhome-manifesto-anti-retail.jpg",
+        "/uploads/unhome-manifesto-domesticity.jpg"
+      ]
     },
     {
       "slug": "w-form",
@@ -839,7 +848,8 @@
     "heroCaption": "Cultural strategy across fashion, luxury, beauty and culture",
     "instagramUrl": "https://www.instagram.com/notcyana",
     "linkedinUrl": "https://www.linkedin.com/in/cyana-ana%C3%AFs-hadjali-b0488521b",
-    "solutionsIntro": "Ready-to-go formats for brands, from first audit to full brand foundation and 360 marketing strategy. Fixed scope, fixed fee, delivered within one month."
+    "solutionsIntro": "Ready-to-go formats for brands, from first audit to full brand foundation and 360 marketing strategy. Fixed scope, fixed fee, delivered within one month.",
+    "c19InstagramUrl": "https://www.instagram.com/c19_consulting"
   },
   "feral": [
     {
