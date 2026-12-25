@@ -76,7 +76,8 @@
           "Instagram",
           "https://www.instagram.com/middaia"
         ]
-      ]
+      ],
+      "metaDescription": "C19 Consulting's work with Middaia, the jewellery label founded by Jade Nguyen Van, across wholesale development, brand book, line sheet, stockist relations and shoot organisation."
     },
     "p-enami": {
       "fig": "Fig. 03",
@@ -354,7 +355,8 @@
       "cardImage": "/assets/work/badseki.jpg",
       "alsoIn": [
         "Creative Direction"
-      ]
+      ],
+      "metaDescription": "C19 Consulting's work with BADSEKI across brand development, marketing strategy, art direction, copywriting, website implementation, social strategy and event production."
     },
     "p-unhome": {
       "fig": "Fig. 14",
@@ -444,7 +446,8 @@
           "FORM",
           "https://form.space/"
         ]
-      ]
+      ],
+      "metaDescription": "C19 Consulting's work with FORM on the Barbican's 'Dirty Looks' exhibition: an interview with curators Karen Van Godtsenhoven and Jon Astbury."
     }
   },
   "workCategories": [
@@ -464,7 +467,8 @@
       "link": [
         "See the full scope",
         "/solutions#cultural-intelligence"
-      ]
+      ],
+      "imageAlt": "Circular map of cultural signals around a central white space"
     },
     {
       "num": "II",
@@ -475,7 +479,8 @@
       "link": [
         "See the full scope",
         "/solutions#brand-management"
-      ]
+      ],
+      "imageAlt": "Woman in a black frayed jacket and satin trousers against white panelled walls"
     },
     {
       "num": "III",
@@ -499,14 +504,16 @@
         "/uploads/1794953280485-creative-direction-archives-13.jpg",
         "/uploads/1794953280486-creative-direction-archives-14.jpg",
         "/uploads/1794953280487-creative-direction-archives-15.jpg"
-      ]
+      ],
+      "imageAlt": "Two archive references side by side: a pale doll-like portrait and a fabric sofa sculpture by Dorothea Tanning"
     },
     {
       "num": "IV",
       "name": "Editorial Writing and Collaboration",
       "tags": "Interviews · essays · copy · artist collaborations",
       "desc": "Interviews, essays, manifestos and brand copy, in French and English. Writing is treated as part of the brand system. C19 also writes with artists, designers and institutions on their own projects.",
-      "image": "/uploads/1794953280417-w-form-dirty-looks-barbican-01.jpg"
+      "image": "/uploads/1794953280417-w-form-dirty-looks-barbican-01.jpg",
+      "imageAlt": "Opening page of the FORM article Dirty Looks at the Barbican, with a stained brown leather garment"
     }
   ],
   "writing": [
@@ -762,7 +769,7 @@
   "site": {
     "brandName": "C19 CONSULTING",
     "heroTagline": "FASHION, CULTURE, TECHNOLOGIES",
-    "heroHeadline": "C19 Consulting is a Paris-based cultural strategy practice working across fashion, luxury, beauty, technology and culture.",
+    "heroHeadline": "C19 Consulting is a Paris-based cultural strategy practice working across fashion, luxury, beauty, technology and culture. The practice combines cultural research, cultural market research, trend analysis, systems thinking and creative direction to help brands clarify their position, develop stronger systems and build more meaningful cultural worlds.",
     "heroAuthor": "Paris / Tokyo",
     "quote": "Cultural strategy, intelligence and world-building for brands shaping what comes next.",
     "selectedWorkIntro": "A selection of strategy, research, editorial and production projects across fashion, beauty, design and culture.",
@@ -790,11 +797,12 @@
     "founderPhoto": "/uploads/cyana-portrait.jpg",
     "heroVideo": "",
     "heroVideoPoster": "",
-    "heroCaption": "Cultural strategy across fashion, luxury, beauty and culture",
+    "heroCaption": "C19 Consulting works with fashion, luxury and beauty brands to turn cultural research, cultural market research and trend analysis into positioning, brand systems and creative direction. C19 also works across technology, archives and systems thinking to help teams understand and shape the cultural systems around them.",
     "instagramUrl": "https://www.instagram.com/notcyana",
     "linkedinUrl": "https://www.linkedin.com/in/cyana-ana%C3%AFs-hadjali-b0488521b",
     "solutionsIntro": "Ready-to-go formats for brands, from first audit to full brand foundation and 360 marketing strategy. Fixed scope, fixed fee, delivered within one month.",
-    "c19InstagramUrl": "https://www.instagram.com/c19_consulting"
+    "c19InstagramUrl": "https://www.instagram.com/c19_consulting",
+    "aboutPara5": "C19's work is designed to be used. The point is for research to become a positioning decision, a brand document, a creative direction, a cultural map or a system a team can continue to operate after the project ends."
   },
   "feral": [
     {
@@ -1043,20 +1051,20 @@
   ],
   "workOrder": [
     "p-form",
+    "p-puig-creo",
     "p-unhome",
-    "p-surrealist-ball",
     "p-enami",
-    "p-ashaalia",
     "p-middaia",
-    "p-premiercri",
+    "p-ashaalia",
     "p-acne",
     "p-messika",
+    "p-surrealist-ball",
+    "p-premiercri",
     "p-cartier",
     "p-dirty-looks",
     "p-palladium",
     "p-carhartt",
     "p-conversations",
-    "p-puig-creo",
     "p-newcoin"
   ],
   "workCategoryLabels": {
