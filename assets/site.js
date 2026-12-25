@@ -5,7 +5,6 @@
   'use strict';
 
   const EMAIL = 'cyana@c19consulting.com';
-  const NAME = 'Cyana-Djoher Anaïs Hadjali';
   const $ = (s, r = document) => r.querySelector(s);
   const main = $('#main'), header = $('#header'), footer = $('#footer');
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -33,6 +32,7 @@
   /* ---------- shared parts ---------- */
   const links = list => (list || []).map(([t, u]) => `<a class="under" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('');
   const steps = list => `<ol class="approach">${(list || []).map(([t, x], i) => `<li><span>${String(i + 1).padStart(2, '0')}</span><span>${esc(t)}</span><span>${esc(x)}</span></li>`).join('')}</ol>`;
+  const insta = (u, who, label = 'Instagram') => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${who}" aria-label="${label}, ${who}">${label}</a>`;
   const social = (url, text) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${text}</a>` : `<span>${text}</span>`;
 
   function renderHeader(path) {
@@ -52,12 +52,12 @@
     const s = C.site;
     footer.innerHTML = `
       <div class="footer-cols">
-        <div><h2>Contact</h2><ul><li><a href="mailto:${EMAIL}">${EMAIL}</a></li><li>${social(s.c19InstagramUrl, 'Instagram, @c19_consulting')}</li><li>${social(s.instagramUrl, 'Instagram, @notcyana')}</li><li>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</li></ul></div>
+        <div><h2>Contact</h2><ul><li><a href="mailto:${EMAIL}">Mail</a></li><li>${insta(s.c19InstagramUrl, '@c19_consulting', 'C19 Instagram')}</li><li>${insta(s.instagramUrl, '@notcyana')}</li><li>${social(s.linkedinUrl, 'LinkedIn')}</li></ul></div>
         <div><h2>Index</h2><ul>${NAV.slice(1).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></div>
         <div><h2>Studio</h2><ul><li>C19 Consulting</li><li>75009 Paris</li><li>Paris / Tokyo</li></ul></div>
-        <div><h2>Company</h2><ul><li><a href="/legal">Legal notice</a></li><li><a href="/writing#feral">FERAL.20290719</a></li></ul></div>
+        <div><h2>Company</h2><ul><li><a href="/legal">Legal notice</a></li></ul></div>
       </div>
-      <div class="footer-base"><span>Based in: Paris / Tokyo</span><span>© 2026 C19 Consulting</span><span class="soc">${social(s.instagramUrl, 'IG')}${social(s.linkedinUrl, 'LI')}</span></div>`;
+      <div class="footer-base"><span>Paris / Tokyo</span><span>© 2026 C19 Consulting</span></div>`;
   }
 
   /* ---------- pages ---------- */
@@ -75,7 +75,7 @@
       <section class="home-sec">
         <div class="sec-head"><h2>Selected work</h2><a href="/work">&gt; View all</a></div>
         <div class="grid">${work.map(p => `
-          <a class="tile" href="/work/${short(p.slug)}"><span class="im">${img(p.homeImage || p.image)}${p.logo ? `<img class="logo" src="${esc(p.logo)}" alt="">` : ''}</span>
+          <a class="tile" href="/work/${short(p.slug)}"><span class="im">${img(p.homeImage || p.image)}${p.logo && !p.homeImage ? `<img class="logo" src="${esc(p.logo)}" alt="">` : ''}</span>
             <span class="cap"><span>${esc(p.featuredTitle || p.title)}</span><span>${esc(p.featuredSubtitle || [p.client, p.year].filter(Boolean).join(', '))}</span></span></a>`).join('')}</div>
       </section>
       <section class="home-sec services">
@@ -129,7 +129,8 @@
             ${(e.process || []).length ? `<h2 class="process">Process</h2><dl class="meta">${e.process.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
             ${(e.links || []).length ? `<p class="links">${links(e.links)}</p>` : ''}</div>
         </div>
-        ${gallery(e).length ? `<div class="gallery${back[0] === '/work' ? ' small' : ''}">${gallery(e).map(u => img(u)).join('')}</div>` : ''}
+        ${e.video ? `<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(e.video.id)}" title="${esc(e.video.title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>${esc(e.video.title)}</figcaption></figure>` : ''}
+        ${gallery(e).length ? `<div class="gallery${e.spreads ? ' spreads' : back[0] === '/work' ? ' small' : ''}">${gallery(e).map(u => img(u)).join('')}</div>` : ''}
       </article>`];
   }
 
@@ -143,14 +144,18 @@
   function piece(s) {
     const f = byShort(feral(), s);
     if (f) return detail(f, ['/writing#feral', 'FERAL.20290719'], 'Article', f.year ? [['Year', f.year]] : [], f.summary);
-    const w = byShort(writing().filter(x => !x.href), s);
+    const w = byShort(writing().filter(x => !x.href && x.kind !== 'research'), s);
     if (!w) return missing();
     return detail(w, ['/writing', 'writing and research'], w.kind === 'research' ? 'Research' : 'Editorial work', [['Published', w.venue], ['Year', w.year]].filter(r => r[1]), w.summary);
   }
 
   function writingPage() {
-    const rows = kind => writing().filter(w => (w.kind === 'research') === (kind === 'research')).map(w => `
-      <li><a class="row" href="${w.href || (w.slug === 'w-feral' ? '#feral' : '/writing/' + short(w.slug))}"><span>${esc(w.num)}</span><span>${esc(w.title)}</span><span>${esc(w.venue)}</span><span>${esc(w.year)}</span></a></li>`).join('');
+    const rows = kind => writing().filter(w => (w.kind === 'research') === (kind === 'research')).map(w => {
+      const cells = `<span>${esc(w.num)}</span><span>${esc(w.title)}</span><span>${esc(w.venue)}</span><span>${esc(w.year)}</span>`;
+      /* PhD research is a list of references: no page behind it, so no link. */
+      return kind === 'research' ? `<li><div class="row">${cells}</div></li>`
+        : `<li><a class="row" href="${w.href || (w.slug === 'w-feral' ? '#feral' : '/writing/' + short(w.slug))}">${cells}</a></li>`;
+    }).join('');
     return ['Writing and research', `
       <section class="w-intro"><p><span>Writing and research</span></p><p>${esc(C.site.writingIntro)}</p></section>
       <section class="rows"><h2>Editorial work</h2><ul>${rows('editorial')}</ul></section>
@@ -173,7 +178,6 @@
         </div>
         <section class="founder"><div class="txt"><h2 class="lined">${esc(s.founderHeading)}</h2>${ps(['founderPara1', 'founderPara2', 'founderPara3'])}</div>
           <div class="pic">${img(s.founderPhoto, 'Cyana-Djoher Anaïs Hadjali')}</div></section>
-        <p class="closing">For consulting, editorial and creative collaborations, contact<br><a href="mailto:${EMAIL}">${EMAIL}</a>.</p>
       </div>`];
   }
 
@@ -186,12 +190,12 @@
         <h2 class="label">01 · On request</h2>
         <div class="decks">${(C.decks || []).map((d, i) => `
           <section class="deck"><div class="im">${d.image ? img(d.image, d.title) : esc(d.placeholder)}</div><h3>${esc(d.title)}</h3><p>${esc(d.desc)}</p><a class="under" href="#contact" data-deck="${i}">&gt; ${esc(d.cta)}</a></section>`).join('')}</div>
-        ${C.management ? `<section id="brand-management"><h2 class="label">02 · ${esc(C.management.title)}</h2><p class="approach-intro">${esc(C.management.intro)}</p>${steps(C.management.steps)}</section>` : ''}
+        ${[['brand-management', C.management], ['cultural-intelligence', C.intelligence]].map(([id, m], i) => m ? `<section id="${id}" class="scope"><h2 class="label">${String(i + 2).padStart(2, '0')} · ${esc(m.title)}</h2><p class="approach-intro">${esc(m.intro)}</p>${steps(m.steps)}</section>` : '').join('')}
         <section id="contact">
           <p class="grey">Contact</p><h2 class="title">${esc(s.closingCTA)}</h2>
           <div class="contact-grid">
             <div class="st"><h3>Studio</h3><p>C19 Consulting<br>75009 Paris</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p>
-              <p>${social(s.c19InstagramUrl, 'Instagram, @c19_consulting')}<br>${social(s.instagramUrl, 'Instagram, @notcyana')}<br>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</p><p class="grey">Paris / Tokyo. Replies within five working days.</p></div>
+              <p>${insta(s.c19InstagramUrl, '@c19_consulting', 'C19 Instagram')}<br>${insta(s.instagramUrl, '@notcyana')}<br>${social(s.linkedinUrl, 'LinkedIn')}</p><p class="grey">Paris / Tokyo. Replies within five working days.</p></div>
             <form data-form="contact"><h3>Write to C19</h3>
               <label class="field">Name<input name="name" autocomplete="name" required></label>
               <label class="field">Company / organisation<input name="company" autocomplete="organization"></label>

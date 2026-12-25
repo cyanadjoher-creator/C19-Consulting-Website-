@@ -28,9 +28,9 @@
     },
     "p-middaia": {
       "fig": "Fig. 02",
-      "title": "Middaia: Wholesale Development and Production",
+      "title": "Middaia: Wholesale Strategy and Development",
       "client": "Maimoun (Brooklyn, NY), BEAMS Tokyo Harajuku, Rumor CDMX",
-      "year": "Ongoing",
+      "year": "",
       "services": "Wholesale development, brand book, line sheet, order sheet, stockist relations, shoot organisation, production coordination",
       "location": "Paris, France",
       "status": "Ongoing",
@@ -38,9 +38,8 @@
       "desc": "Middaia is the independent jewellery label founded by Jade Nguyen Van, who makes each piece by hand in Paris. C19 leads its wholesale development and coordinates its shoots and trunk shows.",
       "image": "/uploads/1794953280448-p-middaia-cover.jpg",
       "cardBullets": [
-        "Wholesale development",
+        "Wholesale strategy and development",
         "Brand book and line sheet",
-        "Trunk show production",
         "Shoot organisation"
       ],
       "gallery": [
@@ -64,16 +63,8 @@
           "Maimoun (Brooklyn, NY), BEAMS Tokyo Harajuku and Rumor CDMX, with follow-up and logistics."
         ],
         [
-          "Trunk show",
-          "Production of the trunk show and press suite at Maimoun, Brooklyn, May 2025."
-        ],
-        [
           "Shoot organisation",
-          "Creative strategy and coordination of the New York trunk show campaign. Photography: Rayan Nohra, assisted by James Krosniak."
-        ],
-        [
-          "Image development",
-          "Direction, references and creative execution, from the first idea to the delivered images."
+          "Creative strategy and coordination of the New York trunk show campaign with Maimoun. Photography: Adam de la Tour."
         ]
       ],
       "links": [
@@ -112,40 +103,6 @@
       "coverInGallery": true,
       "alsoIn": [
         "Creative Direction"
-      ],
-      "process": [
-        [
-          "Strategic planning",
-          "Diagnosis of the brand and its market, priorities by season, brand development plan."
-        ],
-        [
-          "Implementation calendar",
-          "One calendar for product, content, showroom and launch dates, with an owner and a deadline for each action."
-        ],
-        [
-          "Project management",
-          "Direction of the project from top to bottom: suppliers, factory liaison, logistics, follow-up."
-        ],
-        [
-          "Creative direction",
-          "Validation, referencing, iconography and visual research with Imane Medjahed."
-        ],
-        [
-          "Content production",
-          "Shoot planning: budget, moodboards, schedule and call sheet. Images for campaign and e-commerce."
-        ],
-        [
-          "Editorial planning",
-          "Marketing and publication plan around the collection."
-        ],
-        [
-          "Wholesale preparation",
-          "Line sheet, order sheet, pricing structure, delivery terms and minimum order quantities."
-        ],
-        [
-          "Market and sales support",
-          "Showroom negotiation, organisation and buyer follow-up."
-        ]
       ]
     },
     "p-form": {
@@ -167,23 +124,17 @@
       ],
       "featuredTitle": "FORM: Archive Lead and Platform Architect",
       "featuredSubtitle": "Host of FORM Academy formats, interviews",
-      "gallery": [
-        "/uploads/1794953280456-p-form-01.jpg",
-        "/uploads/1794953280457-p-form-02.jpg",
-        "/uploads/1794953280458-p-form-03.jpg",
-        "/uploads/1794953280459-p-form-04.jpg",
-        "/uploads/1794953280460-p-form-05.jpg",
-        "/uploads/1794953280461-p-form-06.jpg",
-        "/uploads/1794953280462-p-form-07.jpg",
-        "/uploads/1794953280463-p-form-08.jpg"
-      ],
+      "gallery": [],
       "cardImage": "/assets/work/form.jpg",
-      "coverInGallery": true,
       "logo": "/assets/form-logo.png",
       "links": [
         [
           "FORM",
           "https://form.space/"
+        ],
+        [
+          "FORM Academy",
+          "https://www.youtube.com/watch?v=VZTZBAiJnAY"
         ],
         [
           "FORM archive",
@@ -193,7 +144,11 @@
           "Instagram",
           "https://www.instagram.com/form.community"
         ]
-      ]
+      ],
+      "video": {
+        "id": "VZTZBAiJnAY",
+        "title": "FORM.academy, Alexander McQueen, Lecture 01 (1969-1990)"
+      }
     },
     "p-acne": {
       "fig": "Fig. 05",
@@ -318,44 +273,6 @@
       "alsoIn": [
         "Creative Direction"
       ],
-      "process": [
-        [
-          "Strategic planning",
-          "Brand audit, positioning and season priorities."
-        ],
-        [
-          "Implementation calendar",
-          "Actions from production to launch set out by week, across collection, shoots, publications and sales."
-        ],
-        [
-          "Project management",
-          "Top-to-bottom follow-up with the founders, partners and agencies."
-        ],
-        [
-          "Brand development",
-          "Product copy across collections, e-commerce structure, brand language."
-        ],
-        [
-          "Creative direction",
-          "Visual positioning, campaign planning, shoot concepts and references."
-        ],
-        [
-          "Content production",
-          "Shoot production and oversight, asset breakdowns, Instagram handled in full."
-        ],
-        [
-          "Editorial planning",
-          "Content calendar, captions and buyer newsletter."
-        ],
-        [
-          "Wholesale preparation",
-          "Buyer-facing materials and retailer database."
-        ],
-        [
-          "Market and sales support",
-          "Retailer outreach, showroom negotiations, sourcing of partners and agencies."
-        ]
-      ],
       "links": [
         [
           "Instagram",
@@ -406,7 +323,14 @@
         "Interviews",
         "Narrative direction"
       ],
-      "gallery": [],
+      "gallery": [
+        "/uploads/1794953280457-p-form-02.jpg",
+        "/uploads/1794953280458-p-form-03.jpg",
+        "/uploads/1794953280459-p-form-04.jpg",
+        "/uploads/1794953280460-p-form-05.jpg",
+        "/uploads/1794953280461-p-form-06.jpg",
+        "/uploads/1794953280462-p-form-07.jpg"
+      ],
       "cardImage": "/assets/work/newcoin.jpg"
     },
     "p-premiercri": {
@@ -414,7 +338,7 @@
       "title": "BADSEKI: Brand development and cultural programming",
       "client": "BADSEKI",
       "year": "2025",
-      "services": "Brand development, digital direction, social strategy, art direction, copywriting and event production",
+      "services": "Brand development, pitch deck, pitching sessions, offer structuring, marketing strategy, co-creative direction, art direction, editorial and copywriting, website implementation and follow-up, digital direction, social strategy, logistics with suppliers and factories, event production",
       "location": "Paris, France",
       "status": "Delivered",
       "category": "Strategy: 360 Marketing, Brand Development & Wholesale",
@@ -434,7 +358,7 @@
     },
     "p-unhome": {
       "fig": "Fig. 14",
-      "title": "UNHOME: Manifesto, Retail Experience",
+      "title": "UNHOME: Research and Theory",
       "client": "UNHOME",
       "year": "2026",
       "services": "Cultural research, manifesto writing, editorial development, invitations and guest coordination",
@@ -445,18 +369,22 @@
       "image": "/assets/work/unhome-cover.jpg",
       "cardBullets": [
         "Manifesto",
-        "Retail experience",
-        "Guest experience"
+        "Experience"
       ],
-      "featuredTitle": "UNHOME: Manifesto",
-      "featuredSubtitle": "Contributor to experience development",
+      "featuredTitle": "UNHOME: Research and Theory",
+      "featuredSubtitle": "Manifesto, experience",
       "gallery": [
         "/uploads/unhome-film-still.jpg",
         "/uploads/unhome-manifesto-anti-retail.jpg",
         "/uploads/unhome-manifesto-domesticity.jpg"
       ],
       "cardImage": "/assets/work/unhome.jpg",
-      "collaborator": "Tibod"
+      "collaborator": "Tibod",
+      "homeImage": "/uploads/unhome-home-4.jpg",
+      "video": {
+        "id": "XuNGpx_WUAg",
+        "title": "UNHOME Manifesto, short film"
+      }
     },
     "p-surrealist-ball": {
       "fig": "Fig. 15",
@@ -529,10 +457,14 @@
   "services": [
     {
       "num": "I",
-      "name": "Cultural Mapping and Intelligence",
+      "name": "Cultural Intelligence and System Thinking",
       "tags": "Cultural and competitive mapping · signal reports · research systems",
       "desc": "C19 maps the references, scenes, behaviours and technologies around a brand, then says which ones matter to it and why. The work can take the form of a map, a report, a city guide or a research system a team can go on using.",
-      "image": "/uploads/c19-cultural-map.jpg"
+      "image": "/uploads/c19-cultural-map.jpg",
+      "link": [
+        "See the full scope",
+        "/solutions#cultural-intelligence"
+      ]
     },
     {
       "num": "II",
@@ -590,7 +522,11 @@
       "gallery": [
         "/uploads/unhome-manifesto-anti-retail.jpg",
         "/uploads/unhome-manifesto-domesticity.jpg"
-      ]
+      ],
+      "video": {
+        "id": "XuNGpx_WUAg",
+        "title": "UNHOME Manifesto, short film"
+      }
     },
     {
       "slug": "w-form",
@@ -689,7 +625,13 @@
       "venue": "Opium Philosophie, 'Ruines' issue",
       "summary": "This essay traces Nietzsche's shadow across ecological thought, reading post-apocalyptic science fiction as a laboratory where the genealogy of morality is re-run under conditions of collapse, and where a future ethics is constructed from the ruins of the present one.",
       "image": "",
-      "gallery": []
+      "gallery": [],
+      "links": [
+        [
+          "Opium Philosophie, Ruines (Vrin)",
+          "https://www.vrin.fr/livre/9782490442249/ruines"
+        ]
+      ]
     },
     {
       "slug": "w-032c",
@@ -841,12 +783,11 @@
     "howWorksPara2": "Depending on the brief, the process may include archival and iconographic research, interviews, cultural and market mapping, strategic workshops, narrative development, creative direction or practical implementation. The scope is shaped around the question, with research translated into clear recommendations and usable materials.",
     "workIntro": "C19 works across strategy, research, creative direction, editorial and production. Each project starts with a specific cultural or organisational question and develops a response suited to its context, from a brand position or archive to a market plan, publication or live experience.",
     "writingIntro": "Writing and research are central to C19's practice. This work brings philosophical inquiry into contact with fashion, images, materials, technologies and contemporary culture. It includes commissioned editorial projects, interviews, independent writing and academic research.",
-    "infoClosingLine": "For consulting, editorial and creative collaborations, contact cyana@c19consulting.com.",
     "footerBlurb": "C19 Consulting · Paris / Tokyo · cyana@c19consulting.com · Instagram @notcyana",
     "footerCopyright": "© C19 Consulting, 2026",
     "footerCity": "Paris / Tokyo",
     "heroImage": "/assets/cheval.jpg",
-    "founderPhoto": "",
+    "founderPhoto": "/uploads/cyana-portrait.jpg",
     "heroVideo": "",
     "heroVideoPoster": "",
     "heroCaption": "Cultural strategy across fashion, luxury, beauty and culture",
@@ -965,19 +906,69 @@
       "slug": "f-issue-02",
       "title": "FERAL.20290719, Issue 0.2",
       "year": "2025",
-      "summary": "FERAL.20290719, Issue 0.2.",
+      "summary": "Enclothed Intimacy, Design Positivity. Four essays on fashion, written and designed by Cyana-Djoher Anaïs Hadjali.",
       "image": "/uploads/1794953280404-f-issue-02-cover.jpg",
       "gallery": [
-        "/uploads/1794953280405-f-issue-02-01.jpg"
-      ]
+        "/uploads/feral-issue-02-01.jpg",
+        "/uploads/feral-issue-02-02.jpg",
+        "/uploads/feral-issue-02-03.jpg",
+        "/uploads/feral-issue-02-04.jpg",
+        "/uploads/feral-issue-02-05.jpg",
+        "/uploads/feral-issue-02-06.jpg",
+        "/uploads/feral-issue-02-07.jpg",
+        "/uploads/feral-issue-02-08.jpg",
+        "/uploads/feral-issue-02-09.jpg",
+        "/uploads/feral-issue-02-10.jpg",
+        "/uploads/feral-issue-02-11.jpg",
+        "/uploads/feral-issue-02-12.jpg",
+        "/uploads/feral-issue-02-13.jpg",
+        "/uploads/feral-issue-02-14.jpg",
+        "/uploads/feral-issue-02-15.jpg",
+        "/uploads/feral-issue-02-16.jpg",
+        "/uploads/feral-issue-02-17.jpg",
+        "/uploads/feral-issue-02-18.jpg",
+        "/uploads/feral-issue-02-19.jpg",
+        "/uploads/feral-issue-02-20.jpg",
+        "/uploads/feral-issue-02-21.jpg",
+        "/uploads/feral-issue-02-22.jpg",
+        "/uploads/feral-issue-02-23.jpg",
+        "/uploads/feral-issue-02-24.jpg",
+        "/uploads/feral-issue-02-25.jpg",
+        "/uploads/feral-issue-02-26.jpg",
+        "/uploads/feral-issue-02-27.jpg",
+        "/uploads/feral-issue-02-28.jpg"
+      ],
+      "spreads": true,
+      "coverInGallery": 0
     },
     {
       "slug": "f-issue-01",
       "title": "FERAL.20290719, Issue 0.1",
       "year": "2024",
-      "summary": "FERAL.20290719, Issue 0.1.",
-      "image": "",
-      "gallery": []
+      "summary": "A Fetish for Hybrids: on our desire for non-human experiences in fashion. Written and designed by Cyana-Djoher Anaïs Hadjali.",
+      "image": "/uploads/feral-issue-01-cover.jpg",
+      "gallery": [
+        "/uploads/feral-issue-01-02.jpg",
+        "/uploads/feral-issue-01-03.jpg",
+        "/uploads/feral-issue-01-04.jpg",
+        "/uploads/feral-issue-01-05.jpg",
+        "/uploads/feral-issue-01-06.jpg",
+        "/uploads/feral-issue-01-07.jpg",
+        "/uploads/feral-issue-01-08.jpg",
+        "/uploads/feral-issue-01-09.jpg",
+        "/uploads/feral-issue-01-10.jpg",
+        "/uploads/feral-issue-01-11.jpg",
+        "/uploads/feral-issue-01-12.jpg",
+        "/uploads/feral-issue-01-13.jpg",
+        "/uploads/feral-issue-01-14.jpg",
+        "/uploads/feral-issue-01-15.jpg",
+        "/uploads/feral-issue-01-16.jpg",
+        "/uploads/feral-issue-01-17.jpg",
+        "/uploads/feral-issue-01-18.jpg",
+        "/uploads/feral-issue-01-19.jpg",
+        "/uploads/feral-issue-01-20.jpg"
+      ],
+      "spreads": true
     },
     {
       "slug": "f-fashion-posthumanism",
@@ -1111,7 +1102,7 @@
       "Audit, priorities, calendar and budget"
     ],
     [
-      "Cultural mapping and intelligence",
+      "Cultural intelligence and system thinking",
       "Cultural and competitive maps, signal reports, research systems"
     ],
     [
@@ -1170,7 +1161,7 @@
     ],
     [
       "Cookies",
-      "This site uses no advertising cookies and no audience measurement tool."
+      "This site uses no advertising cookies and no audience measurement tool. The videos are hosted by YouTube, which may set its own cookies when a video is played."
     ]
   ],
   "management": {
@@ -1208,6 +1199,44 @@
       [
         "Commercial follow-up",
         "Orders, buyers and partners, then adjustments for the next season"
+      ]
+    ]
+  },
+  "intelligence": {
+    "title": "Cultural intelligence, from question to system",
+    "intro": "C19 can answer one question, or build a research system the team goes on using.",
+    "steps": [
+      [
+        "Question and scope",
+        "The decision to be made, the field, the cities and the audiences to look at"
+      ],
+      [
+        "Cultural mapping",
+        "References, scenes, figures and behaviours around the brand, placed on a map"
+      ],
+      [
+        "Competitive mapping",
+        "Where other brands stand, and the space left open"
+      ],
+      [
+        "Signals and trends",
+        "Signal reports, with what each signal means for the brand"
+      ],
+      [
+        "City and scene guides",
+        "Places, people and programmes, city by city"
+      ],
+      [
+        "Archive and iconography",
+        "Sources, visual genealogies and referenced image files"
+      ],
+      [
+        "Research systems",
+        "Archive structure, taxonomy and tools, including AI-assisted research"
+      ],
+      [
+        "Reading and recommendations",
+        "Presentation to the team, then clear directions for product, image and content"
       ]
     ]
   }
