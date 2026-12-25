@@ -33,6 +33,7 @@
   /* ---------- shared parts ---------- */
   const links = list => (list || []).map(([t, u]) => `<a class="under" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('');
   const steps = list => `<ol class="approach">${(list || []).map(([t, x], i) => `<li><span>${String(i + 1).padStart(2, '0')}</span><span>${esc(t)}</span><span>${esc(x)}</span></li>`).join('')}</ol>`;
+  const insta = (u, who) => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${who}" aria-label="Instagram, ${who}">Instagram</a>`;
   const social = (url, text) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${text}</a>` : `<span>${text}</span>`;
 
   function renderHeader(path) {
@@ -52,12 +53,12 @@
     const s = C.site;
     footer.innerHTML = `
       <div class="footer-cols">
-        <div><h2>Contact</h2><ul><li><a href="mailto:${EMAIL}">${EMAIL}</a></li><li>${social(s.c19InstagramUrl, 'Instagram, @c19_consulting')}</li><li>${social(s.instagramUrl, 'Instagram, @notcyana')}</li><li>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</li></ul></div>
+        <div><h2>Contact</h2><ul><li><a href="mailto:${EMAIL}">${EMAIL}</a></li><li>${insta(s.c19InstagramUrl, '@c19_consulting')}</li><li>${insta(s.instagramUrl, '@notcyana')}</li><li>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</li></ul></div>
         <div><h2>Index</h2><ul>${NAV.slice(1).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></div>
         <div><h2>Studio</h2><ul><li>C19 Consulting</li><li>75009 Paris</li><li>Paris / Tokyo</li></ul></div>
-        <div><h2>Company</h2><ul><li><a href="/legal">Legal notice</a></li><li><a href="/writing#feral">FERAL.20290719</a></li></ul></div>
+        <div><h2>Company</h2><ul><li><a href="/legal">Legal notice</a></li></ul></div>
       </div>
-      <div class="footer-base"><span>Based in: Paris / Tokyo</span><span>© 2026 C19 Consulting</span><span class="soc">${social(s.instagramUrl, 'IG')}${social(s.linkedinUrl, 'LI')}</span></div>`;
+      <div class="footer-base"><span>Based in: Paris / Tokyo</span><span>© 2026 C19 Consulting</span><span class="soc">${social(s.linkedinUrl, 'LI')}</span></div>`;
   }
 
   /* ---------- pages ---------- */
@@ -129,8 +130,8 @@
             ${(e.process || []).length ? `<h2 class="process">Process</h2><dl class="meta">${e.process.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
             ${(e.links || []).length ? `<p class="links">${links(e.links)}</p>` : ''}</div>
         </div>
-        ${gallery(e).length ? `<div class="gallery${back[0] === '/work' ? ' small' : ''}">${gallery(e).map(u => img(u)).join('')}</div>` : ''}
         ${e.video ? `<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(e.video.id)}" title="${esc(e.video.title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>${esc(e.video.title)}</figcaption></figure>` : ''}
+        ${gallery(e).length ? `<div class="gallery${e.spreads ? ' spreads' : back[0] === '/work' ? ' small' : ''}">${gallery(e).map(u => img(u)).join('')}</div>` : ''}
       </article>`];
   }
 
@@ -174,7 +175,6 @@
         </div>
         <section class="founder"><div class="txt"><h2 class="lined">${esc(s.founderHeading)}</h2>${ps(['founderPara1', 'founderPara2', 'founderPara3'])}</div>
           <div class="pic">${img(s.founderPhoto, 'Cyana-Djoher Anaïs Hadjali')}</div></section>
-        <p class="closing">For consulting, editorial and creative collaborations, contact<br><a href="mailto:${EMAIL}">${EMAIL}</a>.</p>
       </div>`];
   }
 
@@ -192,7 +192,7 @@
           <p class="grey">Contact</p><h2 class="title">${esc(s.closingCTA)}</h2>
           <div class="contact-grid">
             <div class="st"><h3>Studio</h3><p>C19 Consulting<br>75009 Paris</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p>
-              <p>${social(s.c19InstagramUrl, 'Instagram, @c19_consulting')}<br>${social(s.instagramUrl, 'Instagram, @notcyana')}<br>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</p><p class="grey">Paris / Tokyo. Replies within five working days.</p></div>
+              <p>${insta(s.c19InstagramUrl, '@c19_consulting')}<br>${insta(s.instagramUrl, '@notcyana')}<br>${social(s.linkedinUrl, 'LinkedIn, ' + NAME)}</p><p class="grey">Paris / Tokyo. Replies within five working days.</p></div>
             <form data-form="contact"><h3>Write to C19</h3>
               <label class="field">Name<input name="name" autocomplete="name" required></label>
               <label class="field">Company / organisation<input name="company" autocomplete="organization"></label>

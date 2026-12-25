@@ -461,7 +461,12 @@
         "/uploads/unhome-manifesto-domesticity.jpg"
       ],
       "cardImage": "/assets/work/unhome.jpg",
-      "collaborator": "Tibod"
+      "collaborator": "Tibod",
+      "homeImage": "/uploads/unhome-home.jpg",
+      "video": {
+        "id": "XuNGpx_WUAg",
+        "title": "UNHOME Manifesto, short film"
+      }
     },
     "p-surrealist-ball": {
       "fig": "Fig. 15",
@@ -534,7 +539,7 @@
   "services": [
     {
       "num": "I",
-      "name": "Cultural Mapping and Intelligence",
+      "name": "Cultural Intelligence and System Thinking",
       "tags": "Cultural and competitive mapping · signal reports · research systems",
       "desc": "C19 maps the references, scenes, behaviours and technologies around a brand, then says which ones matter to it and why. The work can take the form of a map, a report, a city guide or a research system a team can go on using.",
       "image": "/uploads/c19-cultural-map.jpg",
@@ -599,7 +604,11 @@
       "gallery": [
         "/uploads/unhome-manifesto-anti-retail.jpg",
         "/uploads/unhome-manifesto-domesticity.jpg"
-      ]
+      ],
+      "video": {
+        "id": "XuNGpx_WUAg",
+        "title": "UNHOME Manifesto, short film"
+      }
     },
     {
       "slug": "w-form",
@@ -856,7 +865,6 @@
     "howWorksPara2": "Depending on the brief, the process may include archival and iconographic research, interviews, cultural and market mapping, strategic workshops, narrative development, creative direction or practical implementation. The scope is shaped around the question, with research translated into clear recommendations and usable materials.",
     "workIntro": "C19 works across strategy, research, creative direction, editorial and production. Each project starts with a specific cultural or organisational question and develops a response suited to its context, from a brand position or archive to a market plan, publication or live experience.",
     "writingIntro": "Writing and research are central to C19's practice. This work brings philosophical inquiry into contact with fashion, images, materials, technologies and contemporary culture. It includes commissioned editorial projects, interviews, independent writing and academic research.",
-    "infoClosingLine": "For consulting, editorial and creative collaborations, contact cyana@c19consulting.com.",
     "footerBlurb": "C19 Consulting · Paris / Tokyo · cyana@c19consulting.com · Instagram @notcyana",
     "footerCopyright": "© C19 Consulting, 2026",
     "footerCity": "Paris / Tokyo",
@@ -980,19 +988,69 @@
       "slug": "f-issue-02",
       "title": "FERAL.20290719, Issue 0.2",
       "year": "2025",
-      "summary": "FERAL.20290719, Issue 0.2.",
+      "summary": "Enclothed Intimacy, Design Positivity. Four essays on fashion, written and designed by Cyana-Djoher Anaïs Hadjali.",
       "image": "/uploads/1794953280404-f-issue-02-cover.jpg",
       "gallery": [
-        "/uploads/1794953280405-f-issue-02-01.jpg"
-      ]
+        "/uploads/feral-issue-02-01.jpg",
+        "/uploads/feral-issue-02-02.jpg",
+        "/uploads/feral-issue-02-03.jpg",
+        "/uploads/feral-issue-02-04.jpg",
+        "/uploads/feral-issue-02-05.jpg",
+        "/uploads/feral-issue-02-06.jpg",
+        "/uploads/feral-issue-02-07.jpg",
+        "/uploads/feral-issue-02-08.jpg",
+        "/uploads/feral-issue-02-09.jpg",
+        "/uploads/feral-issue-02-10.jpg",
+        "/uploads/feral-issue-02-11.jpg",
+        "/uploads/feral-issue-02-12.jpg",
+        "/uploads/feral-issue-02-13.jpg",
+        "/uploads/feral-issue-02-14.jpg",
+        "/uploads/feral-issue-02-15.jpg",
+        "/uploads/feral-issue-02-16.jpg",
+        "/uploads/feral-issue-02-17.jpg",
+        "/uploads/feral-issue-02-18.jpg",
+        "/uploads/feral-issue-02-19.jpg",
+        "/uploads/feral-issue-02-20.jpg",
+        "/uploads/feral-issue-02-21.jpg",
+        "/uploads/feral-issue-02-22.jpg",
+        "/uploads/feral-issue-02-23.jpg",
+        "/uploads/feral-issue-02-24.jpg",
+        "/uploads/feral-issue-02-25.jpg",
+        "/uploads/feral-issue-02-26.jpg",
+        "/uploads/feral-issue-02-27.jpg",
+        "/uploads/feral-issue-02-28.jpg"
+      ],
+      "spreads": true,
+      "coverInGallery": 0
     },
     {
       "slug": "f-issue-01",
       "title": "FERAL.20290719, Issue 0.1",
       "year": "2024",
-      "summary": "FERAL.20290719, Issue 0.1.",
-      "image": "",
-      "gallery": []
+      "summary": "A Fetish for Hybrids: on our desire for non-human experiences in fashion. Written and designed by Cyana-Djoher Anaïs Hadjali.",
+      "image": "/uploads/feral-issue-01-cover.jpg",
+      "gallery": [
+        "/uploads/feral-issue-01-02.jpg",
+        "/uploads/feral-issue-01-03.jpg",
+        "/uploads/feral-issue-01-04.jpg",
+        "/uploads/feral-issue-01-05.jpg",
+        "/uploads/feral-issue-01-06.jpg",
+        "/uploads/feral-issue-01-07.jpg",
+        "/uploads/feral-issue-01-08.jpg",
+        "/uploads/feral-issue-01-09.jpg",
+        "/uploads/feral-issue-01-10.jpg",
+        "/uploads/feral-issue-01-11.jpg",
+        "/uploads/feral-issue-01-12.jpg",
+        "/uploads/feral-issue-01-13.jpg",
+        "/uploads/feral-issue-01-14.jpg",
+        "/uploads/feral-issue-01-15.jpg",
+        "/uploads/feral-issue-01-16.jpg",
+        "/uploads/feral-issue-01-17.jpg",
+        "/uploads/feral-issue-01-18.jpg",
+        "/uploads/feral-issue-01-19.jpg",
+        "/uploads/feral-issue-01-20.jpg"
+      ],
+      "spreads": true
     },
     {
       "slug": "f-fashion-posthumanism",
@@ -1126,7 +1184,7 @@
       "Audit, priorities, calendar and budget"
     ],
     [
-      "Cultural mapping and intelligence",
+      "Cultural intelligence and system thinking",
       "Cultural and competitive maps, signal reports, research systems"
     ],
     [
@@ -1185,7 +1243,7 @@
     ],
     [
       "Cookies",
-      "This site uses no advertising cookies and no audience measurement tool. The FORM Academy video is hosted by YouTube, which may set its own cookies when the video is played."
+      "This site uses no advertising cookies and no audience measurement tool. The videos are hosted by YouTube, which may set its own cookies when a video is played."
     ]
   ],
   "management": {
