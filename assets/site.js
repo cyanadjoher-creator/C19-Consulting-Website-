@@ -15,7 +15,7 @@
   let C = null;            // content.json
   let draft = {};          // values carried to the contact form, never put in the URL
 
-  const NAV = [['/', 'Index'], ['/information', 'Information'], ['/work', 'Work'], ['/writing', 'Writing and research'], ['/solutions', 'Solutions']];
+  const NAV = [['/', 'Home'], ['/information', 'Information'], ['/work', 'Work'], ['/writing', 'Research and editorial'], ['/solutions', 'Solutions']];
 
   /* ---------- data ---------- */
   const projects = () => {
@@ -39,11 +39,11 @@
     const section = '/' + path.split('/')[1];
     header.innerHTML = `
       <a class="brand" href="/"><img src="/assets/logo.png" alt=""><span>C19 Consulting</span></a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <button class="menu-btn" type="button" aria-label="Menu, main navigation" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="nav" id="nav" aria-label="Main">
         ${NAV.map(([h, t]) => `<a href="${h}"${h === section ? ' aria-current="page"' : ''}>${t}</a>`).join('')}
         <span class="place">Paris / Tokyo</span>
-        <a class="contact" href="/solutions#contact">Contact</a>
+        <a class="contact" href="/contact"${path === '/contact' ? ' aria-current="page"' : ''}>Contact</a>
       </nav>`;
     header.classList.remove('open');
   }
@@ -52,7 +52,7 @@
     const s = C.site;
     footer.innerHTML = `
       <div class="footer-cols">
-        <div><h2>Contact</h2><ul><li><a href="mailto:${EMAIL}">Mail</a></li><li>${insta(s.c19InstagramUrl, '@c19_consulting', 'C19 Instagram')}</li><li>${insta(s.instagramUrl, '@notcyana')}</li><li>${social(s.linkedinUrl, 'LinkedIn')}</li></ul></div>
+        <div><h2>Contact</h2><ul><li><a href="mailto:${EMAIL}" aria-label="Mail, ${EMAIL}">Mail</a></li><li>${insta(s.c19InstagramUrl, '@c19_consulting', 'C19 Instagram')}</li><li>${insta(s.instagramUrl, '@notcyana')}</li><li>${social(s.linkedinUrl, 'LinkedIn')}</li></ul></div>
         <div><h2>Index</h2><ul>${NAV.slice(1).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></div>
         <div><h2>Studio</h2><ul><li>C19 Consulting</li><li>75009 Paris</li><li>Paris / Tokyo</li></ul></div>
         <div><h2>Company</h2><ul><li><a href="/legal">Legal notice</a></li></ul></div>
@@ -68,12 +68,12 @@
     return ['', `
       <h1 class="skip">C19 Consulting</h1>
       <section class="hero">
-        <a class="cheval" href="/information" aria-label="Information">${img(s.heroImage, '', true)}</a>
+        <a class="cheval" href="/information" aria-label="Information">${img(s.heroImage, 'Black horse in motion inside a Fibonacci spiral', true)}</a>
         <div class="hero-cap"><p>${esc(s.heroCaption)}</p><a href="/information">&gt; Information</a></div>
       </section>
-      <section class="intro"><p>About</p><p>${esc(s.heroHeadline)} ${esc(s.selectedWorkIntro)}</p></section>
+      <section class="intro"><p>About</p><p>${esc(s.heroHeadline)}</p></section>
       <section class="home-sec">
-        <div class="sec-head"><h2>Selected work</h2><a href="/work">&gt; View all</a></div>
+        <div class="sec-head"><h2>Selected work</h2><a href="/work" aria-label="View all selected work">&gt; View all</a></div>
         <div class="grid">${work.map(p => `
           <a class="tile" href="/work/${short(p.slug)}"><span class="im">${img(p.homeImage || p.image)}${p.logo && !p.homeImage ? `<img class="logo" src="${esc(p.logo)}" alt="">` : ''}</span>
             <span class="cap"><span>${esc(p.featuredTitle || p.title)}</span><span>${esc(p.featuredSubtitle || [p.client, p.year].filter(Boolean).join(', '))}</span></span></a>`).join('')}</div>
@@ -81,19 +81,19 @@
       <section class="home-sec services">
         <div class="sec-head"><h2>What C19 Consulting does</h2><a href="/information">&gt; Information</a></div>
         <div class="grid">${C.services.map(v => `
-          <div class="svc"><span class="im">${img(v.image)}</span>
-            <div class="cap"><span>${esc(v.name)}</span><span>${esc(v.tags)}</span><span class="desc">${esc(v.desc)}</span>${v.link ? `<a class="more" href="${esc(v.link[1])}">&gt; ${esc(v.link[0])}</a>` : ''}</div></div>`).join('')}</div>
+          <div class="svc"><span class="im">${img(v.image, v.imageAlt)}</span>
+            <div class="cap"><span>${esc(v.name)}</span><span>${esc(v.tags)}</span><span class="desc">${esc(v.desc)}</span>${v.link ? `<a class="more" href="${esc(v.link[1])}" aria-label="${esc(v.link[0])}: ${esc(v.name)}">&gt; ${esc(v.link[0])}</a>` : ''}</div></div>`).join('')}</div>
         <p class="approach-intro">${esc(C.approachIntro)}</p>
         ${steps(C.approach)}
       </section>
       <section class="home-sec">
-        <div class="sec-head"><h2>Writing and research</h2><a href="/writing">&gt; View all</a></div>
+        <div class="sec-head"><h2>Research and editorial</h2><a href="/writing" aria-label="View all research and editorial">&gt; View all</a></div>
         <div class="grid six">${pieces.map(f => `
           <a class="tile" href="/writing/${short(f.slug)}"><span class="im">${img(f.image)}</span><span class="cap"><span>${esc(f.homeTitle || f.title)}</span></span></a>`).join('')}</div>
       </section>
       <section class="cta">
         <p>${esc(s.closingCTA)}</p><p class="grey">${esc(s.collaborationLine)}</p>
-        <form data-form="start"><input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email"><button type="submit">Get in touch</button></form>
+        <form data-form="start"><label>Email<input type="email" name="email" autocomplete="email"></label><button type="submit">Get in touch</button></form>
       </section>`];
   }
 
@@ -130,7 +130,7 @@
             ${(e.links || []).length ? `<p class="links">${links(e.links)}</p>` : ''}</div>
         </div>
         ${e.video ? `<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(e.video.id)}" title="${esc(e.video.title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>${esc(e.video.title)}</figcaption></figure>` : ''}
-        ${gallery(e).length ? `<div class="gallery${e.spreads ? ' spreads' : back[0] === '/work' ? ' small' : ''}">${gallery(e).map(u => img(u)).join('')}</div>` : ''}
+        ${gallery(e).length ? `<div class="gallery${e.spreads ? ' spreads' : back[0] === '/work' ? ' small' : ''}">${gallery(e).map((u, i, a) => img(u, `${e.title}, ${e.spreads ? 'spread' : 'image'} ${i + 1} of ${a.length}`)).join('')}</div>` : ''}
       </article>`];
   }
 
@@ -146,7 +146,7 @@
     if (f) return detail(f, ['/writing#feral', 'FERAL.20290719'], 'Article', f.year ? [['Year', f.year]] : [], f.summary);
     const w = byShort(writing().filter(x => !x.href && x.kind !== 'research'), s);
     if (!w) return missing();
-    return detail(w, ['/writing', 'writing and research'], w.kind === 'research' ? 'Research' : 'Editorial work', [['Published', w.venue], ['Year', w.year]].filter(r => r[1]), w.summary);
+    return detail(w, ['/writing', 'research and editorial'], w.kind === 'research' ? 'Research' : 'Editorial work', [['Published', w.venue], ['Year', w.year]].filter(r => r[1]), w.summary);
   }
 
   function writingPage() {
@@ -156,8 +156,8 @@
       return kind === 'research' ? `<li><div class="row">${cells}</div></li>`
         : `<li><a class="row" href="${w.href || (w.slug === 'w-feral' ? '#feral' : '/writing/' + short(w.slug))}">${cells}</a></li>`;
     }).join('');
-    return ['Writing and research', `
-      <section class="w-intro"><p><span>Writing and research</span></p><p>${esc(C.site.writingIntro)}</p></section>
+    return ['Research and editorial', `
+      <section class="w-intro"><h1>Research and editorial</h1><p>${esc(C.site.writingIntro)}</p></section>
       <section class="rows"><h2>Editorial work</h2><ul>${rows('editorial')}</ul></section>
       <section class="feral" id="feral"><h2><span>FERAL.20290719</span><span class="grey">Independent editorial</span></h2>
         <div class="grid">${feral().map(f => `
@@ -172,7 +172,7 @@
       <div class="wrap info">
         <h1 class="title">${esc(s.aboutIntro)}</h1><p class="tag">${esc(s.quote)}</p>
         <div class="cols">
-          <section class="txt"><div class="rule lined"></div><h2>About</h2>${ps(['aboutPara1', 'aboutPara2', 'aboutPara3', 'aboutPara4'])}</section>
+          <section class="txt"><div class="rule lined"></div><h2>About</h2>${ps(['aboutPara1', 'aboutPara2', 'aboutPara3', 'aboutPara4', 'aboutPara5'])}</section>
           <section><h2 class="lined">Selected clients</h2>${li(C.clients)}
             <h2 class="lined roles">Ongoing roles</h2><p class="grey" style="margin-top:20px">Projects Cyana-Djoher Anaïs Hadjali works within, not only for.</p>${li(C.collaborators)}</section>
         </div>
@@ -181,7 +181,26 @@
       </div>`];
   }
 
-  const SUBJECTS = ['Cultural intelligence', 'Brand Foundation', 'Consulting', 'Editorial', 'Collaboration', 'Press'];
+  /* The contact section: at the foot of Solutions, and on its own at /contact. */
+  function contactBlock(h) {
+    const s = C.site;
+    return `<section id="contact">
+          <p class="grey">Contact</p><${h} class="title">${esc(s.closingCTA)}</${h}>
+          <div class="contact-grid">
+            <div class="st"><h3>Studio</h3><p>C19 Consulting<br>75009 Paris</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p>
+              <p>${insta(s.c19InstagramUrl, '@c19_consulting', 'C19 Instagram')}<br>${insta(s.instagramUrl, '@notcyana')}<br>${social(s.linkedinUrl, 'LinkedIn')}</p><p class="grey">Paris / Tokyo. Replies within five working days.</p></div>
+            <form data-form="contact"><h3>Write to C19</h3>
+              <label class="field">Name<input name="name" autocomplete="name" required></label>
+              <label class="field">Company / organisation<input name="company" autocomplete="organization"></label>
+              <label class="field">Email<input type="email" name="email" autocomplete="email" value="${esc(draft.email)}" required></label>
+              <label class="field">Message<textarea name="message" required></textarea></label>
+              <button class="under" type="submit">Get in touch</button><p class="status" role="status"></p>
+            </form>
+          </div>
+        </section>`;
+  }
+  const contact = () => ['Contact', `<div class="wrap sol">${contactBlock('h1')}</div>`];
+
   function solutions() {
     const s = C.site;
     return ['Solutions for businesses', `
@@ -191,21 +210,7 @@
         <div class="decks">${(C.decks || []).map((d, i) => `
           <section class="deck"><div class="im">${d.image ? img(d.image, d.title) : esc(d.placeholder)}</div><h3>${esc(d.title)}</h3><p>${esc(d.desc)}</p><a class="under" href="#contact" data-deck="${i}">&gt; ${esc(d.cta)}</a></section>`).join('')}</div>
         ${[['brand-management', C.management], ['cultural-intelligence', C.intelligence]].map(([id, m], i) => m ? `<section id="${id}" class="scope"><h2 class="label">${String(i + 2).padStart(2, '0')} · ${esc(m.title)}</h2><p class="approach-intro">${esc(m.intro)}</p>${steps(m.steps)}</section>` : '').join('')}
-        <section id="contact">
-          <p class="grey">Contact</p><h2 class="title">${esc(s.closingCTA)}</h2>
-          <div class="contact-grid">
-            <div class="st"><h3>Studio</h3><p>C19 Consulting<br>75009 Paris</p><p><a href="mailto:${EMAIL}">${EMAIL}</a></p>
-              <p>${insta(s.c19InstagramUrl, '@c19_consulting', 'C19 Instagram')}<br>${insta(s.instagramUrl, '@notcyana')}<br>${social(s.linkedinUrl, 'LinkedIn')}</p><p class="grey">Paris / Tokyo. Replies within five working days.</p></div>
-            <form data-form="contact"><h3>Write to C19</h3>
-              <label class="field">Name<input name="name" autocomplete="name" required></label>
-              <label class="field">Company / organisation<input name="company" autocomplete="organization"></label>
-              <label class="field">Email<input type="email" name="email" autocomplete="email" value="${esc(draft.email)}" required></label>
-              <fieldset><legend>Subject</legend><div class="chips">${SUBJECTS.map(x => `<label><input type="radio" name="subject" value="${x}"><span>${x}</span></label>`).join('')}</div></fieldset>
-              <label class="field">Message<textarea name="message" required></textarea></label>
-              <button class="under" type="submit">Send</button><p class="status" role="status"></p>
-            </form>
-          </div>
-        </section>
+        ${contactBlock('h2')}
       </div>`];
   }
 
@@ -213,10 +218,10 @@
     <div class="wrap legal"><p class="grey">Legal notice · mentions légales</p><h1 class="title">Legal notice and privacy.</h1>
       <dl>${(C.legal || []).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>`];
 
-  const missing = () => ['Page not found', `<div class="wrap legal"><p class="grey">404</p><h1 class="title">This page does not exist.</h1><p style="margin-top:24px"><a href="/">&gt; Index</a></p></div>`];
+  const missing = () => ['Page not found', `<div class="wrap legal"><p class="grey">404</p><h1 class="title">This page does not exist.</h1><p style="margin-top:24px"><a href="/">&gt; Home</a></p></div>`];
 
   /* ---------- router ---------- */
-  const ROUTES = { '/': home, '/work': work, '/writing': writingPage, '/information': information, '/solutions': solutions, '/legal': legal };
+  const ROUTES = { '/': home, '/work': work, '/writing': writingPage, '/information': information, '/solutions': solutions, '/contact': contact, '/legal': legal };
   let shown = null;        // path + query currently on screen
 
   function render() {
@@ -228,8 +233,23 @@
       : missing();
     renderHeader(path);
     main.innerHTML = page[1];
-    document.title = page[0] ? `${page[0]} | C19 Consulting` : 'C19 Consulting';
+    setHead(path, page[0]);
     shown = location.pathname + location.search;
+  }
+
+  /* The page arrives with its own tags (build.mjs); this keeps them right when
+     the visitor moves from page to page without a reload. */
+  function setHead(path, name) {
+    const p = SEO.pages(C).find(x => x.path === path);
+    document.title = p ? p.title : `${name} | C19 Consulting`;
+    const set = (sel, attr, v) => { const el = $(sel, document.head); if (el) el.setAttribute(attr, v); };
+    set('meta[name=robots]', 'content', p ? 'index, follow' : 'noindex');
+    if (!p) return;
+    set('link[rel=canonical]', 'href', p.url);
+    set('meta[name=description]', 'content', p.description);
+    for (const [k, v] of [['title', p.title], ['description', p.description], ['image', p.image]]) { set(`meta[property="og:${k}"]`, 'content', v); set(`meta[name="twitter:${k}"]`, 'content', v); }
+    set('meta[property="og:url"]', 'content', p.url);
+    set('meta[property="og:image:alt"]', 'content', p.alt);
   }
 
   const saveScroll = () => history.replaceState({ ...history.state, y: scrollY }, '');
@@ -271,7 +291,6 @@
     e.preventDefault();
     if (a.dataset.deck) {
       const d = C.decks[a.dataset.deck], f = $('[data-form=contact]');
-      f.elements.subject.value = d.subject;
       if (!f.elements.message.value) f.elements.message.value = `Hello, I would like to receive the ${d.title}.`;
     }
     // "Back to…" is a real back step when the visitor came from that page.
@@ -284,8 +303,8 @@
     if (!f.dataset.form) return;
     e.preventDefault();
     const v = Object.fromEntries(new FormData(f));
-    if (f.dataset.form === 'start') { draft = { email: v.email }; go('/solutions#contact'); return; }
-    const subject = `${v.subject || 'Enquiry'}: ${v.company || v.name}`;
+    if (f.dataset.form === 'start') { draft = { email: v.email }; go('/contact'); return; }
+    const subject = `Enquiry: ${v.company || v.name}`;
     const body = `${v.message}\n\n${v.name}${v.company ? '\n' + v.company : ''}\n${v.email}`;
     location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     $('.status', f).textContent = `Your email app should open with this message ready to send. If it does not, write to ${EMAIL}.`;
