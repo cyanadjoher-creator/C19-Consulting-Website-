@@ -439,7 +439,7 @@
     },
     "p-unhome": {
       "fig": "Fig. 14",
-      "title": "UNHOME: Manifesto, Retail Experience",
+      "title": "UNHOME: Research and Theory",
       "client": "UNHOME",
       "year": "2026",
       "services": "Cultural research, manifesto writing, editorial development, invitations and guest coordination",
@@ -450,11 +450,10 @@
       "image": "/assets/work/unhome-cover.jpg",
       "cardBullets": [
         "Manifesto",
-        "Retail experience",
-        "Guest experience"
+        "Experience"
       ],
-      "featuredTitle": "UNHOME: Manifesto",
-      "featuredSubtitle": "Contributor to experience development",
+      "featuredTitle": "UNHOME: Research and Theory",
+      "featuredSubtitle": "Manifesto, experience",
       "gallery": [
         "/uploads/unhome-film-still.jpg",
         "/uploads/unhome-manifesto-anti-retail.jpg",
