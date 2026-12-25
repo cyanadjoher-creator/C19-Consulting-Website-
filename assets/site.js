@@ -145,14 +145,18 @@
   function piece(s) {
     const f = byShort(feral(), s);
     if (f) return detail(f, ['/writing#feral', 'FERAL.20290719'], 'Article', f.year ? [['Year', f.year]] : [], f.summary);
-    const w = byShort(writing().filter(x => !x.href), s);
+    const w = byShort(writing().filter(x => !x.href && x.kind !== 'research'), s);
     if (!w) return missing();
     return detail(w, ['/writing', 'writing and research'], w.kind === 'research' ? 'Research' : 'Editorial work', [['Published', w.venue], ['Year', w.year]].filter(r => r[1]), w.summary);
   }
 
   function writingPage() {
-    const rows = kind => writing().filter(w => (w.kind === 'research') === (kind === 'research')).map(w => `
-      <li><a class="row" href="${w.href || (w.slug === 'w-feral' ? '#feral' : '/writing/' + short(w.slug))}"><span>${esc(w.num)}</span><span>${esc(w.title)}</span><span>${esc(w.venue)}</span><span>${esc(w.year)}</span></a></li>`).join('');
+    const rows = kind => writing().filter(w => (w.kind === 'research') === (kind === 'research')).map(w => {
+      const cells = `<span>${esc(w.num)}</span><span>${esc(w.title)}</span><span>${esc(w.venue)}</span><span>${esc(w.year)}</span>`;
+      /* PhD research is a list of references: no page behind it, so no link. */
+      return kind === 'research' ? `<li><div class="row">${cells}</div></li>`
+        : `<li><a class="row" href="${w.href || (w.slug === 'w-feral' ? '#feral' : '/writing/' + short(w.slug))}">${cells}</a></li>`;
+    }).join('');
     return ['Writing and research', `
       <section class="w-intro"><p><span>Writing and research</span></p><p>${esc(C.site.writingIntro)}</p></section>
       <section class="rows"><h2>Editorial work</h2><ul>${rows('editorial')}</ul></section>
