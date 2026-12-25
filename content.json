@@ -167,23 +167,17 @@
       ],
       "featuredTitle": "FORM: Archive Lead and Platform Architect",
       "featuredSubtitle": "Host of FORM Academy formats, interviews",
-      "gallery": [
-        "/uploads/1794953280456-p-form-01.jpg",
-        "/uploads/1794953280457-p-form-02.jpg",
-        "/uploads/1794953280458-p-form-03.jpg",
-        "/uploads/1794953280459-p-form-04.jpg",
-        "/uploads/1794953280460-p-form-05.jpg",
-        "/uploads/1794953280461-p-form-06.jpg",
-        "/uploads/1794953280462-p-form-07.jpg",
-        "/uploads/1794953280463-p-form-08.jpg"
-      ],
+      "gallery": [],
       "cardImage": "/assets/work/form.jpg",
-      "coverInGallery": true,
       "logo": "/assets/form-logo.png",
       "links": [
         [
           "FORM",
           "https://form.space/"
+        ],
+        [
+          "FORM Academy",
+          "https://www.youtube.com/watch?v=VZTZBAiJnAY"
         ],
         [
           "FORM archive",
@@ -193,7 +187,11 @@
           "Instagram",
           "https://www.instagram.com/form.community"
         ]
-      ]
+      ],
+      "video": {
+        "id": "VZTZBAiJnAY",
+        "title": "FORM.academy, Alexander McQueen, Lecture 01 (1969-1990)"
+      }
     },
     "p-acne": {
       "fig": "Fig. 05",
@@ -406,7 +404,15 @@
         "Interviews",
         "Narrative direction"
       ],
-      "gallery": [],
+      "gallery": [
+        "/uploads/1794953280457-p-form-02.jpg",
+        "/uploads/1794953280458-p-form-03.jpg",
+        "/uploads/1794953280459-p-form-04.jpg",
+        "/uploads/1794953280460-p-form-05.jpg",
+        "/uploads/1794953280461-p-form-06.jpg",
+        "/uploads/1794953280462-p-form-07.jpg",
+        "/uploads/1794953280463-p-form-08.jpg"
+      ],
       "cardImage": "/assets/work/newcoin.jpg"
     },
     "p-premiercri": {
@@ -693,7 +699,13 @@
       "venue": "Opium Philosophie, 'Ruines' issue",
       "summary": "This essay traces Nietzsche's shadow across ecological thought, reading post-apocalyptic science fiction as a laboratory where the genealogy of morality is re-run under conditions of collapse, and where a future ethics is constructed from the ruins of the present one.",
       "image": "",
-      "gallery": []
+      "gallery": [],
+      "links": [
+        [
+          "Opium Philosophie, Ruines (Vrin)",
+          "https://www.vrin.fr/livre/9782490442249/ruines"
+        ]
+      ]
     },
     {
       "slug": "w-032c",
@@ -1174,7 +1186,7 @@
     ],
     [
       "Cookies",
-      "This site uses no advertising cookies and no audience measurement tool."
+      "This site uses no advertising cookies and no audience measurement tool. The FORM Academy video is hosted by YouTube, which may set its own cookies when the video is played."
     ]
   ],
   "management": {

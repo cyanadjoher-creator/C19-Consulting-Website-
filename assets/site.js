@@ -130,6 +130,7 @@
             ${(e.links || []).length ? `<p class="links">${links(e.links)}</p>` : ''}</div>
         </div>
         ${gallery(e).length ? `<div class="gallery${back[0] === '/work' ? ' small' : ''}">${gallery(e).map(u => img(u)).join('')}</div>` : ''}
+        ${e.video ? `<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(e.video.id)}" title="${esc(e.video.title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>${esc(e.video.title)}</figcaption></figure>` : ''}
       </article>`];
   }
 

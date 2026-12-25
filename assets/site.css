@@ -254,3 +254,8 @@ body{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .svc .cap>span:first-child{text-transform:uppercase}
 .svc .cap>span:nth-child(2){color:var(--ink)}
 .svc .cap>.desc{color:var(--grey)}
+
+/* video at the foot of a project page */
+.video{margin-top:72px}
+.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#f2f2f2}
+.video figcaption{margin-top:12px;color:var(--grey)}
