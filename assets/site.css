@@ -249,3 +249,8 @@ body{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .tile .cap,.svc .cap>span:not(.desc),.approach li,.row{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 .row>span:last-child{text-align:right}
 .title{text-align:left}
+
+/* services: title in capitals, areas in black, explanation in grey */
+.svc .cap>span:first-child{text-transform:uppercase}
+.svc .cap>span:nth-child(2){color:var(--ink)}
+.svc .cap>.desc{color:var(--grey)}
