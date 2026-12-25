@@ -75,7 +75,7 @@
       <section class="home-sec">
         <div class="sec-head"><h2>Selected work</h2><a href="/work">&gt; View all</a></div>
         <div class="grid">${work.map(p => `
-          <a class="tile" href="/work/${short(p.slug)}"><span class="im">${img(p.homeImage || p.image)}${p.logo ? `<img class="logo" src="${esc(p.logo)}" alt="">` : ''}</span>
+          <a class="tile" href="/work/${short(p.slug)}"><span class="im">${img(p.homeImage || p.image)}${p.logo && !p.homeImage ? `<img class="logo" src="${esc(p.logo)}" alt="">` : ''}</span>
             <span class="cap"><span>${esc(p.featuredTitle || p.title)}</span><span>${esc(p.featuredSubtitle || [p.client, p.year].filter(Boolean).join(', '))}</span></span></a>`).join('')}</div>
       </section>
       <section class="home-sec services">
