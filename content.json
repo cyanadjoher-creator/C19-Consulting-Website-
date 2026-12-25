@@ -191,8 +191,7 @@
       "video": {
         "id": "VZTZBAiJnAY",
         "title": "FORM.academy, Alexander McQueen, Lecture 01 (1969-1990)"
-      },
-      "homeImage": "/uploads/form-home.jpg"
+      }
     },
     "p-acne": {
       "fig": "Fig. 05",
@@ -463,7 +462,7 @@
       ],
       "cardImage": "/assets/work/unhome.jpg",
       "collaborator": "Tibod",
-      "homeImage": "/uploads/unhome-home-2.jpg",
+      "homeImage": "/uploads/unhome-home-3.jpg",
       "video": {
         "id": "XuNGpx_WUAg",
         "title": "UNHOME Manifesto, short film"
