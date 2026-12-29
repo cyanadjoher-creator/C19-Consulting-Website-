@@ -542,9 +542,31 @@
       "kind": "editorial",
       "title": "FORM: Archive research, interviews and FORM Academy",
       "venue": "FORM, Archive Lead and Platform Architect",
-      "summary": "",
-      "image": "",
-      "href": "/work/form"
+      "summary": "As Archive Lead and Platform Architect, Cyana-Djoher Anaïs Hadjali develops FORM's archive platform: its architecture, sourcing and the structuring of designer histories. She hosts FORM Academy, a video format on fashion designers drawn from her doctoral research, and leads editorial research and interviews.",
+      "image": "/uploads/1794953280455-p-form-cover.jpg",
+      "video": {
+        "id": "VZTZBAiJnAY",
+        "title": "FORM.academy, Alexander McQueen, Lecture 01 (1969-1990)"
+      },
+      "links": [
+        [
+          "FORM",
+          "https://form.space/"
+        ],
+        [
+          "FORM Academy",
+          "https://www.youtube.com/watch?v=VZTZBAiJnAY"
+        ],
+        [
+          "FORM archive",
+          "https://archive.form.space/blogs/archive"
+        ],
+        [
+          "Instagram",
+          "https://www.instagram.com/form.community"
+        ]
+      ],
+      "metaDescription": "FORM's archive platform and FORM Academy: Cyana-Djoher Anaïs Hadjali's work as Archive Lead and Platform Architect."
     },
     {
       "slug": "w-form-dirty-looks-barbican",
@@ -757,8 +779,8 @@
     "Harper's Bazaar Turkey × Cartier"
   ],
   "collaborators": [
-    "FORM, Archive Lead and Platform Architect",
-    "UNHOME, collaborator"
+    "FORM (Archive Lead and Platform Architect)",
+    "UNHOME (collaborator)"
   ],
   "featuredSlugs": [
     "p-form",
@@ -797,7 +819,7 @@
     "founderPhoto": "/uploads/cyana-portrait.jpg",
     "heroVideo": "",
     "heroVideoPoster": "",
-    "heroCaption": "C19 Consulting works with fashion, luxury and beauty brands to turn cultural research, cultural market research and trend analysis into positioning, brand systems and creative direction. C19 also works across technology, archives and systems thinking to help teams understand and shape the cultural systems around them.",
+    "heroCaption": "C19 Consulting works with fashion, luxury and beauty brands to turn cultural research, cultural market research and trend analysis into positioning, brand systems and creative direction.",
     "instagramUrl": "https://www.instagram.com/notcyana",
     "linkedinUrl": "https://www.linkedin.com/in/cyana-ana%C3%AFs-hadjali-b0488521b",
     "solutionsIntro": "Ready-to-go formats for brands, from first audit to full brand foundation and 360 marketing strategy. Fixed scope, fixed fee, delivered within one month.",
@@ -1089,7 +1111,8 @@
       "cta": "Request capabilities deck",
       "subject": "Consulting",
       "placeholder": "[ Capabilities deck cover ]",
-      "image": "/uploads/deck-capabilities-cover.jpg"
+      "image": "/uploads/deck-capabilities-cover.jpg",
+      "audience": "For Fashion, Beauty and Wellness brands"
     },
     {
       "title": "Cultural Intelligence Deck",
@@ -1097,7 +1120,8 @@
       "cta": "Request cultural intelligence deck",
       "subject": "Cultural intelligence",
       "placeholder": "[ Cultural Intelligence profile cover ]",
-      "image": "/uploads/deck-cultural-intelligence-cover.jpg"
+      "image": "/uploads/deck-cultural-intelligence-cover.jpg",
+      "audience": "Cultural Intelligence"
     }
   ],
   "workCategoryNotes": {

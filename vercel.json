@@ -13,6 +13,11 @@
       ],
       "destination": "https://www.c19consulting.com/:path*",
       "permanent": false
+    },
+    {
+      "source": "/work/:slug",
+      "destination": "/work",
+      "permanent": false
     }
   ],
   "rewrites": [

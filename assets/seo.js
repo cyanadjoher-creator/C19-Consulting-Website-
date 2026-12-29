@@ -5,7 +5,6 @@
   const ORIGIN = 'https://www.c19consulting.com';
   const HORSE = ['/assets/cheval.jpg', 'Black horse in motion inside a Fibonacci spiral, the image of C19 Consulting'];
   const short = slug => slug.replace(/^[pwf]-/, '');
-  const lower = s => /^[A-Z][a-z]/.test(s) && !/^(French|English|Japanese|Paris)/.test(s) ? s[0].toLowerCase() + s.slice(1) : s;
   const cut = (s, n = 200) => { s = s.replace(/\s+/g, ' ').trim(); return s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 3)).replace(/[,;:.]$/, '') + '...'; };
 
   const MAIN = [
@@ -21,8 +20,6 @@
   function pages(C) {
     const page = (path, title, description, image, alt) => ({ path, title, description, url: ORIGIN + path, image: ORIGIN + encodeURI(image || HORSE[0]), alt: image ? alt : HORSE[1] });
     const list = MAIN.map(m => page(...m));
-    for (const [slug, p] of Object.entries(C.collection)) if (!p.hidden)
-      list.push(page('/work/' + short(slug), p.title + ' | C19 Consulting', p.metaDescription || `C19 Consulting's work with ${p.client} across ${lower(p.services)}.`, p.image, p.title));
     /* same rule as site.js: PhD references and entries that link elsewhere have no page */
     for (const w of C.writing) if (!w.hidden && !w.href && w.kind !== 'research' && w.slug !== 'w-feral')
       list.push(page('/writing/' + short(w.slug), w.title + ' | C19 Consulting', w.metaDescription || cut(w.summary), w.image, w.title));

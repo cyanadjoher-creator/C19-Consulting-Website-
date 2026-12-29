@@ -71,20 +71,17 @@
         <a class="cheval" href="/information" aria-label="Information">${img(s.heroImage, 'Black horse in motion inside a Fibonacci spiral', true)}</a>
         <div class="hero-cap"><p>${esc(s.heroCaption)}</p><a href="/information">&gt; Information</a></div>
       </section>
-      <section class="intro"><p>About</p><p>${esc(s.heroHeadline)}</p></section>
       <section class="home-sec">
         <div class="sec-head"><h2>Selected work</h2><a href="/work" aria-label="View all selected work">&gt; View all</a></div>
         <div class="grid">${work.map(p => `
-          <a class="tile" href="/work/${short(p.slug)}"><span class="im">${img(p.homeImage || p.image)}${p.logo && !p.homeImage ? `<img class="logo" src="${esc(p.logo)}" alt="">` : ''}</span>
-            <span class="cap"><span>${esc(p.featuredTitle || p.title)}</span><span>${esc(p.featuredSubtitle || [p.client, p.year].filter(Boolean).join(', '))}</span></span></a>`).join('')}</div>
+          <div class="tile"><span class="im">${img(p.homeImage || p.image, p.title)}${p.logo && !p.homeImage ? `<img class="logo" src="${esc(p.logo)}" alt="">` : ''}</span>
+            <div class="cap"><h3>${esc(p.featuredTitle || p.title)}</h3><span>${esc(p.featuredSubtitle || (p.cardBullets || []).join(' · '))}</span></div></div>`).join('')}</div>
       </section>
       <section class="home-sec services">
         <div class="sec-head"><h2>What C19 Consulting does</h2><a href="/information">&gt; Information</a></div>
         <div class="grid">${C.services.map(v => `
           <div class="svc"><span class="im">${img(v.image, v.imageAlt)}</span>
-            <div class="cap"><span>${esc(v.name)}</span><span>${esc(v.tags)}</span><span class="desc">${esc(v.desc)}</span>${v.link ? `<a class="more" href="${esc(v.link[1])}" aria-label="${esc(v.link[0])}: ${esc(v.name)}">&gt; ${esc(v.link[0])}</a>` : ''}</div></div>`).join('')}</div>
-        <p class="approach-intro">${esc(C.approachIntro)}</p>
-        ${steps(C.approach)}
+            <div class="cap"><span>${esc(v.name)}</span><span>${esc(v.tags)}</span>${v.link ? `<a class="more" href="${esc(v.link[1])}" aria-label="${esc(v.link[0])}: ${esc(v.name)}">&gt; ${esc(v.link[0])}</a>` : ''}</div></div>`).join('')}</div>
       </section>
       <section class="home-sec">
         <div class="sec-head"><h2>Research and editorial</h2><a href="/writing" aria-label="View all research and editorial">&gt; View all</a></div>
@@ -92,7 +89,7 @@
           <a class="tile" href="/writing/${short(f.slug)}"><span class="im">${img(f.image)}</span><span class="cap"><span>${esc(f.homeTitle || f.title)}</span></span></a>`).join('')}</div>
       </section>
       <section class="cta">
-        <p>${esc(s.closingCTA)}</p><p class="grey">${esc(s.collaborationLine)}</p>
+        <p>${esc(s.closingCTA)}</p>
         <form data-form="start"><label>Email<input type="email" name="email" autocomplete="email"></label><button type="submit">Get in touch</button></form>
       </section>`];
   }
@@ -113,8 +110,8 @@
       <nav class="filters" aria-label="Filter projects">${f(0, 'All')}${cats.map((c, i) => f(i + 1, label(c))).join('')}</nav>
       ${cat && (C.workCategoryNotes || {})[cat] ? `<p class="note">${esc(C.workCategoryNotes[cat])}</p>` : ''}
       <div class="grid work">${list.map((p, i) => `
-        <a class="tile" href="/work/${short(p.slug)}"><span class="im">${img(p.cardImage || p.image, '', i < 4)}</span>
-          <span class="cap"><span>${esc(p.title)}</span><span>${esc(label(cat || p.category))}</span><span class="bul">${esc((p.cardBullets || []).join(', '))}</span></span></a>`).join('')}</div>`];
+        <div class="tile"><span class="im">${img(p.cardImage || p.image, p.title, i < 4)}</span>
+          <div class="cap"><h2>${esc(p.title)}</h2><span class="bul">${esc(p.services)}</span></div></div>`).join('')}</div>`];
   }
 
   function detail(e, back, kind, rows, body) {
@@ -132,13 +129,6 @@
         ${e.video ? `<figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(e.video.id)}" title="${esc(e.video.title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>${esc(e.video.title)}</figcaption></figure>` : ''}
         ${gallery(e).length ? `<div class="gallery${e.spreads ? ' spreads' : back[0] === '/work' ? ' small' : ''}">${gallery(e).map((u, i, a) => img(u, `${e.title}, ${e.spreads ? 'spread' : 'image'} ${i + 1} of ${a.length}`)).join('')}</div>` : ''}
       </article>`];
-  }
-
-  function project(s) {
-    const p = byShort(projects(), s);
-    if (!p) return missing();
-    const rows = [['Client', p.client], ['Collaborator', p.collaborator], ['Year', p.year], ['Services', p.services], ['Location', p.location], ['Status', p.status]].filter(r => r[1]);
-    return detail(p, ['/work', 'work'], [p.category, ...(p.alsoIn || [])].map(label).join(', '), rows, p.desc);
   }
 
   function piece(s) {
@@ -167,17 +157,13 @@
 
   function information() {
     const s = C.site, ps = keys => keys.map(k => s[k]).filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('');
-    const li = a => `<ul class="list">${(a || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+    const line = (name, a) => `<div><dt>${name}</dt><dd>${esc((a || []).join(', '))}</dd></div>`;
     return ['Information', `
       <div class="wrap info">
-        <h1 class="title">${esc(s.aboutIntro)}</h1><p class="tag">${esc(s.quote)}</p>
-        <div class="cols">
-          <section class="txt"><div class="rule lined"></div><h2>About</h2>${ps(['aboutPara1', 'aboutPara2', 'aboutPara3', 'aboutPara4', 'aboutPara5'])}</section>
-          <section><h2 class="lined">Selected clients</h2>${li(C.clients)}
-            <h2 class="lined roles">Ongoing roles</h2><p class="grey" style="margin-top:20px">Projects Cyana-Djoher Anaïs Hadjali works within, not only for.</p>${li(C.collaborators)}</section>
-        </div>
-        <section class="founder"><div class="txt"><h2 class="lined">${esc(s.founderHeading)}</h2>${ps(['founderPara1', 'founderPara2', 'founderPara3'])}</div>
-          <div class="pic">${img(s.founderPhoto, 'Cyana-Djoher Anaïs Hadjali')}</div></section>
+        <section class="founder"><div class="txt"><h1 class="title">${esc(s.founderHeading)}</h1>${ps(['founderPara1', 'founderPara2', 'founderPara3'])}</div>
+          <div class="pic">${img(s.founderPhoto, 'Cyana-Djoher Anaïs Hadjali', true)}</div></section>
+        <dl class="lines">${line('Clients', C.clients)}${line('Part of', C.collaborators)}</dl>
+        <section class="practice"><h2 class="title">C19 Consulting</h2><div class="txt">${ps(['heroHeadline', 'aboutPara2', 'aboutPara3', 'aboutPara4', 'aboutPara5'])}</div></section>
       </div>`];
   }
 
@@ -208,7 +194,7 @@
         <p class="grey">Solutions for businesses</p><h1 class="title">${esc(s.solutionsIntro)}</h1>
         <h2 class="label">01 · On request</h2>
         <div class="decks">${(C.decks || []).map((d, i) => `
-          <section class="deck"><div class="im">${d.image ? img(d.image, d.title) : esc(d.placeholder)}</div><h3>${esc(d.title)}</h3><p>${esc(d.desc)}</p><a class="under" href="#contact" data-deck="${i}">&gt; ${esc(d.cta)}</a></section>`).join('')}</div>
+          <section class="deck"><p class="for">${esc(d.audience)}</p><div class="im">${d.image ? img(d.image, d.title) : esc(d.placeholder)}</div><h3>${esc(d.title)}</h3><p>${esc(d.desc)}</p><a class="under" href="#contact" data-deck="${i}">&gt; ${esc(d.cta)}</a></section>`).join('')}</div>
         ${[['brand-management', C.management], ['cultural-intelligence', C.intelligence]].map(([id, m], i) => m ? `<section id="${id}" class="scope"><h2 class="label">${String(i + 2).padStart(2, '0')} · ${esc(m.title)}</h2><p class="approach-intro">${esc(m.intro)}</p>${steps(m.steps)}</section>` : '').join('')}
         ${contactBlock('h2')}
       </div>`];
@@ -228,7 +214,6 @@
     const path = location.pathname.replace(/\/+$/, '') || '/';
     const [, section, slug, extra] = path.split('/');
     const page = ROUTES[path] ? ROUTES[path](new URLSearchParams(location.search))
-      : !extra && section === 'work' ? project(slug)
       : !extra && section === 'writing' ? piece(slug)
       : missing();
     renderHeader(path);
