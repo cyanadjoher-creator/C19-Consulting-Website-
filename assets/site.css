@@ -146,11 +146,14 @@ a.row:hover{text-decoration:none;background:#fafafa}
 .founder .title{margin-bottom:32px}
 .founder .pic{max-width:100%;aspect-ratio:358/418}
 .founder .pic img{width:100%;height:100%;object-fit:cover}
-.lines{margin-top:72px;border-top:1px solid var(--line-soft)}
-.lines div{display:grid;grid-template-columns:104px minmax(0,1fr);padding:14px 0 15px;border-bottom:1px solid var(--line-soft);text-align:left}
-.lines dt{color:var(--grey)}
-.practice{margin-top:96px}
-.practice .txt{max-width:560px;margin-top:32px}
+.logos{display:grid;grid-template-columns:104px minmax(0,1fr);border-top:1px solid var(--line-soft);padding:20px 0 24px;text-align:left}
+.founder + .logos{margin-top:72px}
+.logos:last-child{border-bottom:1px solid var(--line-soft)}
+.logos h2{color:var(--grey);padding-top:20px}
+.logos ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 24px}
+.logos li{min-height:56px;display:flex;align-items:center;hyphens:manual;-webkit-hyphens:manual}
+.logos img{height:48px;width:auto;max-width:100%;object-fit:contain}
+.logos img[alt=FORM]{height:auto;width:52px}
 
 /* Solutions */
 .sol{padding-top:75px}
@@ -221,6 +224,9 @@ a.row:hover{text-decoration:none;background:#fafafa}
   .cta input{width:100%;font-size:16px}
   .field input,.field textarea{font-size:16px}
   .founder .pic{width:100%;max-width:358px}
+  .logos{grid-template-columns:minmax(0,1fr)}
+  .logos h2{padding-top:0}
+  .logos ul{grid-template-columns:repeat(2,minmax(0,1fr))}
   .sol .label,.scopes{margin-top:64px}
   .scope{grid-template-columns:minmax(0,1fr);row-gap:8px}
   .deck{padding:16px}

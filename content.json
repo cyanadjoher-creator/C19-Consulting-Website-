@@ -779,8 +779,8 @@
     "Harper's Bazaar Turkey × Cartier"
   ],
   "collaborators": [
-    "FORM (Archive Lead and Platform Architect)",
-    "UNHOME (collaborator)"
+    "FORM",
+    "UNHOME"
   ],
   "featuredSlugs": [
     "p-form",
@@ -804,9 +804,9 @@
     "aboutPara3": "The practice is grounded in fashion, luxury, beauty and visual culture, with a clear focus on technology, platform architecture and the cultural systems forming around them. Its work moves between long-term thinking and practical decisions, from defining a position to shaping how it is expressed through a brand, collection, campaign, publication or experience.",
     "aboutPara4": "C19 also works with artists, designers and independent cultural practitioners on research, writing, editorial and creative projects. These collaborations sit alongside client commissions and contribute to an ongoing exchange between practice and culture.",
     "founderHeading": "Cyana-Djoher Anaïs Hadjali, founder",
-    "founderPara1": "Cyana-Djoher Anaïs Hadjali is a researcher and strategist working across fashion, aesthetics and cultural practice. She has extensive experience in fashion and beauty, alongside work in editorial research, archives, creative direction, brand development and fashion production.",
-    "founderPara2": "Her academic training spans contemporary philosophy, visual cultures and management, with graduate studies at École normale supérieure (ENS), EHESS and HEC Paris. She is a PhD candidate in aesthetics and fashion theory at Université Paris 1 Panthéon-Sorbonne and the University of Bologna, and participates in the Institut Français de la Mode's Doctoral Research Programme.",
-    "founderPara3": "Her research informs C19's approach to cultural mapping, material histories, image-making and the systems through which fashion acquires meaning. It gives the practice a strong theoretical foundation while keeping its recommendations connected to the decisions creative and commercial teams need to make.",
+    "founderPara1": "Cyana-Djoher Anaïs Hadjali is a researcher and strategist. Her graduate studies in contemporary philosophy, visual cultures and management took her to École normale supérieure (ENS), EHESS and HEC Paris. She is a PhD candidate in aesthetics and fashion theory at Université Paris 1 Panthéon-Sorbonne and the University of Bologna, within the Institut Français de la Mode's Doctoral Research Programme.",
+    "founderPara2": "She has worked in fashion and beauty across editorial research, archives, creative direction, brand development and production.",
+    "founderPara3": "She is the founder of C19 Consulting, a Paris-based cultural strategy practice working across fashion, luxury, beauty, technology and culture. Her research informs its approach, which combines cultural and market research, trend analysis, systems thinking and creative direction. The work is designed to be used: a positioning decision, a brand document, a creative direction, a cultural map or a system the team can run after the project ends.",
     "howWorksHeading": "From cultural signals to clear direction",
     "howWorksPara1": "C19 approaches each brief as a connected system. A brand's position is shaped by its history, products, audiences, images, language, channels and relationships to wider culture. The work maps those connections, identifies what is changing and develops a point of view the organisation can use.",
     "howWorksPara2": "Depending on the brief, the process may include archival and iconographic research, interviews, cultural and market mapping, strategic workshops, narrative development, creative direction or practical implementation. The scope is shaped around the question, with research translated into clear recommendations and usable materials.",
@@ -1271,5 +1271,9 @@
         "Presentation to the team, then clear directions for product, image and content"
       ]
     ]
+  },
+  "logos": {
+    "PUIG": "/assets/logos/puig.png",
+    "FORM": "/assets/form-logo.png"
   }
 }

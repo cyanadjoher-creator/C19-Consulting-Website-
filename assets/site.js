@@ -156,13 +156,13 @@
 
   function information() {
     const s = C.site, ps = keys => keys.map(k => s[k]).filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('');
-    const line = (name, a) => `<div><dt>${name}</dt><dd>${esc((a || []).join(', '))}</dd></div>`;
+    /* A name without a logo file yet is set in type; add the file to "logos" in content.json. */
+    const line = (name, a) => `<section class="logos"><h2>${name}</h2><ul>${(a || []).map(x => `<li>${(C.logos || {})[x] ? img(C.logos[x], x) : esc(x)}</li>`).join('')}</ul></section>`;
     return ['Information', `
       <div class="wrap info">
         <section class="founder"><div class="txt"><h1 class="title">${esc(s.founderHeading)}</h1>${ps(['founderPara1', 'founderPara2', 'founderPara3'])}</div>
           <div class="pic">${img(s.founderPhoto, 'Cyana-Djoher Anaïs Hadjali', true)}</div></section>
-        <dl class="lines">${line('Clients', C.clients)}${line('Part of', C.collaborators)}</dl>
-        <section class="practice"><h2 class="title">C19 Consulting</h2><div class="txt">${ps(['heroHeadline', 'aboutPara2', 'aboutPara3', 'aboutPara4', 'aboutPara5'])}</div></section>
+        ${line('Clients', C.clients)}${line('Collaborator', C.collaborators)}
       </div>`];
   }
 
