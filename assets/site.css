@@ -149,11 +149,10 @@ a.row:hover{text-decoration:none;background:#fafafa}
 .logos{display:grid;grid-template-columns:104px minmax(0,1fr);border-top:1px solid var(--line-soft);padding:20px 0 24px;text-align:left}
 .founder + .logos{margin-top:72px}
 .logos:last-child{border-bottom:1px solid var(--line-soft)}
-.logos h2{color:var(--grey);padding-top:20px}
+.logos h2{color:var(--grey);padding-top:24px}
 .logos ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 24px}
-.logos li{min-height:56px;display:flex;align-items:center;hyphens:manual;-webkit-hyphens:manual}
-.logos img{height:48px;width:auto;max-width:100%;object-fit:contain}
-.logos img[alt=FORM]{height:auto;width:52px}
+.logos li{min-height:64px;display:flex;align-items:center;gap:8px;hyphens:manual;-webkit-hyphens:manual}
+.logos img{flex:none;height:auto}
 
 /* Solutions */
 .sol{padding-top:75px}

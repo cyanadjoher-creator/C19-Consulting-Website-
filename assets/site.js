@@ -156,8 +156,10 @@
 
   function information() {
     const s = C.site, ps = keys => keys.map(k => s[k]).filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('');
-    /* A name without a logo file yet is set in type; add the file to "logos" in content.json. */
-    const line = (name, a) => `<section class="logos"><h2>${name}</h2><ul>${(a || []).map(x => `<li>${(C.logos || {})[x] ? img(C.logos[x], x) : esc(x)}</li>`).join('')}</ul></section>`;
+    /* "logos" in content.json: [file, width] for each name, black on transparent.
+       A name without a file is set in type; Newcoin's is a symbol, so its name stays beside it. */
+    const mark = x => { const l = (C.logos || {})[x]; return l ? l.map(([src, w], n) => `<img src="${esc(src)}" alt="${n || x.startsWith('Newcoin') ? '' : esc(x)}" style="width:${w}px">`).join('<span>×</span>') + (x.startsWith('Newcoin') ? `<span>${esc(x)}</span>` : '') : esc(x); };
+    const line = (name, a) => `<section class="logos"><h2>${name}</h2><ul>${(a || []).map(x => `<li>${mark(x)}</li>`).join('')}</ul></section>`;
     return ['Information', `
       <div class="wrap info">
         <section class="founder"><div class="txt"><h1 class="title">${esc(s.founderHeading)}</h1>${ps(['founderPara1', 'founderPara2', 'founderPara3'])}</div>

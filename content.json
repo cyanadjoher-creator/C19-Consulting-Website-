@@ -1273,7 +1273,75 @@
     ]
   },
   "logos": {
-    "PUIG": "/assets/logos/puig.png",
-    "FORM": "/assets/form-logo.png"
+    "PUIG": [
+      [
+        "/assets/logos/puig.png",
+        34
+      ]
+    ],
+    "Acne Studios": [
+      [
+        "/assets/logos/acne.png",
+        122
+      ]
+    ],
+    "Messika": [
+      [
+        "/assets/logos/messika.png",
+        104
+      ]
+    ],
+    "Carhartt WIP": [
+      [
+        "/assets/logos/carhartt.png",
+        112
+      ]
+    ],
+    "Middaia": [
+      [
+        "/assets/logos/middaia.png",
+        64
+      ]
+    ],
+    "ASHAALIA": [
+      [
+        "/assets/logos/ashaalia.png",
+        64
+      ]
+    ],
+    "BADSEKI": [
+      [
+        "/assets/logos/badseki.png",
+        122
+      ]
+    ],
+    "Newcoin Research Center": [
+      [
+        "/assets/logos/newcoin.png",
+        36
+      ]
+    ],
+    "Palladium": [
+      [
+        "/assets/logos/palladium.png",
+        82
+      ]
+    ],
+    "Harper's Bazaar Turkey × Cartier": [
+      [
+        "/assets/logos/bazaar.png",
+        74
+      ],
+      [
+        "/assets/logos/cartier.png",
+        62
+      ]
+    ],
+    "FORM": [
+      [
+        "/assets/form-logo.png",
+        52
+      ]
+    ]
   }
 }
