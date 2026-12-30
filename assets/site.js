@@ -31,7 +31,6 @@
 
   /* ---------- shared parts ---------- */
   const links = list => (list || []).map(([t, u]) => `<a class="under" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('');
-  const steps = list => `<ol class="approach">${(list || []).map(([t, x], i) => `<li><span>${String(i + 1).padStart(2, '0')}</span><span>${esc(t)}</span><span>${esc(x)}</span></li>`).join('')}</ol>`;
   const insta = (u, who, label = 'Instagram') => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${who}" aria-label="${label}, ${who}">${label}</a>`;
   const social = (url, text) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${text}</a>` : `<span>${text}</span>`;
 
@@ -195,7 +194,7 @@
         <h2 class="label">01 · On request</h2>
         <div class="decks">${(C.decks || []).map((d, i) => `
           <section class="deck"><p class="for">${esc(d.audience)}</p><div class="im">${d.image ? img(d.image, d.title) : esc(d.placeholder)}</div><h3>${esc(d.title)}</h3><p>${esc(d.desc)}</p><a class="under" href="#contact" data-deck="${i}">&gt; ${esc(d.cta)}</a></section>`).join('')}</div>
-        ${[['brand-management', C.management], ['cultural-intelligence', C.intelligence]].map(([id, m], i) => m ? `<section id="${id}" class="scope"><h2 class="label">${String(i + 2).padStart(2, '0')} · ${esc(m.title)}</h2><p class="approach-intro">${esc(m.intro)}</p>${steps(m.steps)}</section>` : '').join('')}
+        <div class="scopes">${[['brand-management', C.management], ['cultural-intelligence', C.intelligence]].map(([id, m], i) => m ? `<section id="${id}" class="scope"><h2>${String(i + 2).padStart(2, '0')} · ${esc(m.title)}</h2><div><p>${esc(m.steps.map(x => x[0]).join('\u00a0· '))}</p><p class="grey">${esc(m.intro)}</p></div></section>` : '').join('')}</div>
         ${contactBlock('h2')}
       </div>`];
   }

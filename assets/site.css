@@ -80,14 +80,12 @@ a.tile:hover .cap>span:first-child{text-decoration:underline;text-underline-offs
 .svc{display:grid;grid-template-columns:129px minmax(0,400px);gap:var(--gap);align-items:start}
 .svc .im{aspect-ratio:3/4}
 .svc .more{display:inline-block;margin-top:8px}
-.sol .approach-intro{margin-top:36px;padding:0}
-.sol .approach li{padding-left:0;padding-right:0}
-.scope + #contact{margin-top:64px}
+.scopes{margin-top:120px;border-top:1px solid var(--line-soft)}
+.scope{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:44px;padding:20px 0 22px;border-bottom:1px solid var(--line-soft);text-align:left}
+.scope p{hyphens:manual;-webkit-hyphens:manual}
+.scope .grey{margin-top:4px}
+.scopes + #contact{margin-top:64px}
 .sol>#contact:first-child{padding-top:0}
-.approach-intro{margin:72px 0 20px;padding:0 var(--pad);max-width:520px}
-.approach{list-style:none;border-bottom:1px solid var(--line)}
-.approach li{display:grid;grid-template-columns:104px minmax(0,508fr) minmax(0,588fr);border-top:1px solid var(--line);padding:11px var(--pad) 12px;color:var(--grey)}
-.approach li>span:nth-child(2){color:var(--ink);padding-right:24px}
 .im{position:relative}
 .im .logo{position:absolute;left:6%;bottom:6%;width:21%;height:auto;object-fit:contain}
 .detail .logo{width:52px;height:auto;margin-bottom:24px}
@@ -194,9 +192,7 @@ a.row:hover{text-decoration:none;background:#fafafa}
 @media (max-width:760px){
   .intro{margin-top:56px}
   .intro + .home-sec{margin-top:80px}
-  .approach li{grid-template-columns:68px minmax(0,1fr)}
-  .approach li>span:last-child{grid-column:2}
-  .brand{margin-right:0}
+      .brand{margin-right:0}
   .menu-btn{display:block;padding:12px 0 12px 24px}
   .nav{display:none;position:absolute;top:var(--header);left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px var(--pad) 24px;border-bottom:1px solid var(--line)}
   .nav a{padding:10px 0;font-size:16px;line-height:24px}
@@ -225,7 +221,8 @@ a.row:hover{text-decoration:none;background:#fafafa}
   .cta input{width:100%;font-size:16px}
   .field input,.field textarea{font-size:16px}
   .founder .pic{width:100%;max-width:358px}
-  .sol .label{margin-top:64px}
+  .sol .label,.scopes{margin-top:64px}
+  .scope{grid-template-columns:minmax(0,1fr);row-gap:8px}
   .deck{padding:16px}
   .contact-grid{margin-top:48px}
   .legal dl div{grid-template-columns:1fr;gap:8px}
@@ -237,7 +234,7 @@ body{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .title,h1,h2,h3,.header,.footer,.filters,.bar,button,.links{hyphens:manual;-webkit-hyphens:manual}
 .header,.footer,.filters,.bar{text-align:left}
 /* short captions stay left-aligned: justified, they open gaps between words */
-.tile .cap,.svc .cap>span:not(.desc),.approach li,.row{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+.tile .cap,.svc .cap>span:not(.desc),.row{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 .row>span:last-child{text-align:right}
 .title{text-align:left}
 
