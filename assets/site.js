@@ -74,7 +74,7 @@
         <div class="sec-head"><h2>Selected work</h2><a href="/work" aria-label="View all selected work">&gt; View all</a></div>
         <div class="grid">${work.map(p => `
           <div class="tile"><span class="im">${img(p.homeImage || p.image, p.title)}${p.logo && !p.homeImage ? `<img class="logo" src="${esc(p.logo)}" alt="">` : ''}</span>
-            <div class="cap"><h3>${esc(p.featuredTitle || p.title)}</h3><span>${esc(p.featuredSubtitle || (p.cardBullets || []).join(' · '))}</span></div></div>`).join('')}</div>
+            <div class="cap"><h3>${esc(p.featuredTitle || p.title)}</h3></div></div>`).join('')}</div>
       </section>
       <section class="home-sec services">
         <div class="sec-head"><h2>What C19 Consulting does</h2><a href="/information">&gt; Information</a></div>

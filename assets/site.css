@@ -245,7 +245,7 @@ body{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .title{text-align:left}
 
 /* services: title in capitals, areas in black, explanation in grey */
-.svc .cap>span:first-child{text-transform:uppercase}
+.svc .cap>span:first-child,.tile .cap>h3{text-transform:uppercase}
 .svc .cap>span:nth-child(2){color:var(--grey)}
 
 /* video at the foot of a project page */
